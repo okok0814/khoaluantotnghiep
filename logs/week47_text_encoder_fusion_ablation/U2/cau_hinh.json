@@ -1,0 +1,16 @@
+{
+  "cau_hinh": {
+    "id": "U2",
+    "encoder": "unifashion",
+    "fusion": "attention",
+    "epochs": 15,
+    "batch_size": 256,
+    "seed": 42,
+    "lr": 0.001,
+    "nhan_dien_meta": "ebb006b6a73a67c0550c6e2775d59ada149fc334139a5ec5f95b4c2456be8e3f",
+    "nhan_dien_ids_anh": "7ab57287ccb8303f26ebb9f91516881ed417be5e4820ea907709c7a7e5bfe7b4",
+    "nhan_dien_text": "7ed8ff1d89763e756729b08ab8cec8a76d7277cb43f400ed72ada217f0faccdd"
+  },
+  "so_tham_so_hoc": 1444352,
+  "epoch_hoan_tat": 15
+}

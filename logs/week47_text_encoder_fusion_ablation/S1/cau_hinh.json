@@ -1,0 +1,16 @@
+{
+  "cau_hinh": {
+    "id": "S1",
+    "encoder": "sbert",
+    "fusion": "concat",
+    "epochs": 15,
+    "batch_size": 256,
+    "seed": 42,
+    "lr": 0.001,
+    "nhan_dien_meta": "ebb006b6a73a67c0550c6e2775d59ada149fc334139a5ec5f95b4c2456be8e3f",
+    "nhan_dien_ids_anh": "7ab57287ccb8303f26ebb9f91516881ed417be5e4820ea907709c7a7e5bfe7b4",
+    "nhan_dien_text": "da21bf826b57bf4bc5b4375a268bef73fefe27fcb75fd003306aa59ce12eb56b"
+  },
+  "so_tham_so_hoc": 1181184,
+  "epoch_hoan_tat": 15
+}
