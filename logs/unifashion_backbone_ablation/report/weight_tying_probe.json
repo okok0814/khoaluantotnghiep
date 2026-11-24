@@ -1,0 +1,17 @@
+{
+  "scope": "Tiny synthetic Q-former fixture; uses actual protected upstream class and current load_parent",
+  "original_constructor_ties_embedding_decoder": true,
+  "original_partial_assign_separates_parameters": true,
+  "replacement_tied_before_load": true,
+  "parent_embedding_preserved_after_load": false,
+  "embedding_equals_parent_decoder_after_load": true,
+  "fixture_parent_embedding_value": 2.0,
+  "fixture_parent_decoder_value": 7.0,
+  "fixture_loaded_embedding_value": 7.0,
+  "production_embedding_shape": [
+    30523,
+    768
+  ],
+  "production_embedding_parameters": 23441664,
+  "limitation": "Export contains no checkpoint tensors; actual parent embedding/decoder differences are not measured here."
+}

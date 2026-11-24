@@ -1,0 +1,5 @@
+backbone,saved_steps,planned_steps,status
+eva_g,9000,9000,evaluated
+resnet50,9000,9000,evaluated
+clip,9000,9000,evaluated
+fashionclip,9000,9000,evaluated

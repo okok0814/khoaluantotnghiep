@@ -1,0 +1,83 @@
+{
+  "method": "image_caption_score",
+  "protocol": {
+    "queries_sha256": "9a574a3d2c194d2a8039f5af638febad67ef945978802e21fda51b17e0a8f2a1",
+    "gallery_sha256": {
+      "dress": "21ff91d53c23859da91bfd49f3acc139b7f3a3dc944fc4e4a80194468cf14bab",
+      "shirt": "b82effbf7352a6f828b38c45eb32e53d726bd4d6fd81d6290c81eeb2c68e3234",
+      "toptee": "ee42b2505275dd7a19b11ddb88c9264aab2d77f4e59b075fb1c7c3095d02f412"
+    },
+    "split": "val",
+    "exclude_reference": true,
+    "ks": [
+      10,
+      50
+    ],
+    "tie_break": "descending score, then official gallery order",
+    "query_text": "Week6 FashionCLIP metadata text; identical raw text for all methods",
+    "aggregation": "per-category, unweighted category macro, query-weighted micro; percentages"
+  },
+  "provenance": {
+    "experiment_id": "6267cbc39b5ff37e61325a87048ac898830d8d3b436f87ee5ed5435bccbd079e",
+    "backbone": "fashionclip",
+    "adaptation_steps": 9000,
+    "samples_seen": 18000,
+    "checkpoint_sha256": "6aca486ae73dcfece0780dbf73bafcab7874671dad3767629f7277c9488dfef0",
+    "parent_sha256": "1b41d1f442785030c51148b0538097b17fd1aec8b3d7653c0b4829adf448b9e5",
+    "gallery_captions_sha256": "681e20b05dfaa24a809cd9cf79850f20e551029561f746349b5dc99ce3319b60",
+    "model_report": {
+      "model": "patrickjohncyh/fashion-clip",
+      "revision": "7e3ba62ce16b379a1ab479346b66f192e76f51b7",
+      "native_width": 768,
+      "tokens": 50,
+      "encoder_tensor_sha256": "0de90ecbb24a9897baa46953b9b5a372c6f0684b99bcd547462954eaf579d77f",
+      "new_keys": [
+        "ln_vision.projection.bias",
+        "ln_vision.projection.weight"
+      ],
+      "trainable_parameters": 188075454,
+      "adapter_parameters": 1082752,
+      "original_runtime_sha256": "ab27b7634b40bf271957f67311a775bc7d976184311676dcd957eda875ceed66"
+    },
+    "scoring": "Official UniFashion inference; image score primary; released gallery-caption score secondary",
+    "precision": "fp32",
+    "batch_size": 4
+  },
+  "summary": [
+    {
+      "category": "dress",
+      "queries": 2017,
+      "gallery_size": 3817,
+      "Recall@10": 7.486365889935548,
+      "Recall@50": 20.2776400594943
+    },
+    {
+      "category": "shirt",
+      "queries": 2038,
+      "gallery_size": 6346,
+      "Recall@10": 7.75269872423945,
+      "Recall@50": 18.15505397448479
+    },
+    {
+      "category": "toptee",
+      "queries": 1961,
+      "gallery_size": 5373,
+      "Recall@10": 6.476287608363079,
+      "Recall@50": 17.899031106578274
+    },
+    {
+      "category": "MACRO",
+      "queries": 6016,
+      "gallery_size": null,
+      "Recall@10": 7.238450740846026,
+      "Recall@50": 18.77724171351912
+    },
+    {
+      "category": "MICRO",
+      "queries": 6016,
+      "gallery_size": null,
+      "Recall@10": 7.247340425531915,
+      "Recall@50": 18.783244680851062
+    }
+  ]
+}

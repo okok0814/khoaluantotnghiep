@@ -1,0 +1,5 @@
+backbone,trainable_parameters,adapter_parameters,non_adapter_trainable_parameters
+eva_g,210434366,0,210434366
+resnet50,189877694,2884992,186992702
+clip,188075454,1082752,186992702
+fashionclip,188075454,1082752,186992702

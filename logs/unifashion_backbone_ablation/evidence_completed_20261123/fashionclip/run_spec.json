@@ -1,0 +1,18 @@
+{
+  "experiment_id": "6267cbc39b5ff37e61325a87048ac898830d8d3b436f87ee5ed5435bccbd079e",
+  "backbone": "fashionclip",
+  "model_report": {
+    "model": "patrickjohncyh/fashion-clip",
+    "revision": "7e3ba62ce16b379a1ab479346b66f192e76f51b7",
+    "native_width": 768,
+    "tokens": 50,
+    "encoder_tensor_sha256": "0de90ecbb24a9897baa46953b9b5a372c6f0684b99bcd547462954eaf579d77f",
+    "new_keys": [
+      "ln_vision.projection.bias",
+      "ln_vision.projection.weight"
+    ],
+    "trainable_parameters": 188075454,
+    "adapter_parameters": 1082752,
+    "original_runtime_sha256": "ab27b7634b40bf271957f67311a775bc7d976184311676dcd957eda875ceed66"
+  }
+}

@@ -1,0 +1,22 @@
+{
+  "loader_version": "v2_separate_decoder_exact_tensor_check",
+  "tests_passed": 12,
+  "failures": 0,
+  "checks": [
+    "old overwrite reproduced with distinct parent embedding/decoder",
+    "v2 exact transfer of every parent tensor",
+    "independent embedding and decoder; original bias tie retained",
+    "parameter count increases by exactly embedding matrix size",
+    "decoder unused by retrieval loss; embedding and adapter receive gradients",
+    "resume preserves all tensor values and optimizer parameter references",
+    "other alias conflicts rejected",
+    "original forward/backward and inference",
+    "historical audit still uses archived v1 source",
+    "notebook syntax and all 41 bundled file hashes"
+  ],
+  "actual_parent_tensor_check": "performed by Colab preflight; not available locally",
+  "gpu_v2_runs_completed": false,
+  "old_results_repaired": false,
+  "bundle_sha256": "0dd020a751eebba48a2fec5f2da7383b68d28717a5486661513efe819661b447",
+  "new_experiment_folder": "fp32_b2_seed42_v2_untied"
+}

@@ -1,0 +1,33 @@
+{
+  "status": "prepared_and_cpu_verified",
+  "tests": 12,
+  "failed": 0,
+  "gpu_training_executed": false,
+  "real_ablation_recall_available": false,
+  "actual_data_checks": {
+    "train_queries": 18000,
+    "batches": 9000,
+    "batch_size": 2,
+    "duplicate_targets_per_batch": 0,
+    "validation_queries": 6016,
+    "protocol_and_caption_hashes_match_completed_reference": true
+  },
+  "bundle_sha256": "6cb81a0c07b34edf6200dab7ec6e805aa560aa789d2b612e1d7023abd05ad1b9",
+  "bundle_files": 41,
+  "checks": [
+    "protected original forward/backward and projection gradients",
+    "frozen encoder and normalization",
+    "full CLIP checkpoint loading and rejection of missing visual weights",
+    "resume optimizer/RNG parity",
+    "prediction integrity and Recall recalculation",
+    "report pending/completed status and tampering rejection",
+    "notebook syntax and bundle source hashes"
+  ],
+  "limitation": "CPU fixtures are not T4 capacity, convergence or experiment evidence",
+  "fresh_bundle_cache_setup": {
+    "fresh_bundle_tests_passed": 7,
+    "cache_parent_absent_before_cell": true,
+    "actual_notebook_cache_setup_executed": true,
+    "bundle_sha256": "6cb81a0c07b34edf6200dab7ec6e805aa560aa789d2b612e1d7023abd05ad1b9"
+  }
+}

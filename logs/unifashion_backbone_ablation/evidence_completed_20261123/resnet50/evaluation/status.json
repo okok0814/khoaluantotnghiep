@@ -1,0 +1,11 @@
+{
+  "status": "evaluation_completed",
+  "queries": 6016,
+  "experiment_id": "6267cbc39b5ff37e61325a87048ac898830d8d3b436f87ee5ed5435bccbd079e",
+  "files": {
+    "image_score.json": "768567ea6ca08c301c2b91042cd74e6afdac95ab5bc6f4beecfeb428be585c91",
+    "image_score_per_query.csv": "b82158870465ca0154db1e546356dbda10e1834aeeaca987f2b4a3e8011cb1e3",
+    "image_caption_score.json": "026b8bee34151fd725218d7cd8c9b10916dc35e68b16857271bc7233162f4382",
+    "image_caption_score_per_query.csv": "775d50b84920752c4195eb85c332bdd2c78941eadf25263958e6dda490323282"
+  }
+}

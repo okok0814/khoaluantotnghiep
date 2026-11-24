@@ -1,0 +1,12 @@
+{
+  "clip": {
+    "model": "openai/clip-vit-base-patch32",
+    "requested": "main",
+    "revision": "3d74acf9a28c67741b2f4f2ea7635f0aaf6f0268"
+  },
+  "fashionclip": {
+    "model": "patrickjohncyh/fashion-clip",
+    "requested": "7e3ba62ce16b379a1ab479346b66f192e76f51b7",
+    "revision": "7e3ba62ce16b379a1ab479346b66f192e76f51b7"
+  }
+}

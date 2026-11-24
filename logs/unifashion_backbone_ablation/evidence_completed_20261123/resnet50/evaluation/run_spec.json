@@ -1,0 +1,25 @@
+{
+  "experiment_id": "6267cbc39b5ff37e61325a87048ac898830d8d3b436f87ee5ed5435bccbd079e",
+  "backbone": "resnet50",
+  "adaptation_steps": 9000,
+  "samples_seen": 18000,
+  "checkpoint_sha256": "50fd92bd7447a11bf09cf582f672555445c0116c3518858de95449db2d17ca72",
+  "parent_sha256": "1b41d1f442785030c51148b0538097b17fd1aec8b3d7653c0b4829adf448b9e5",
+  "gallery_captions_sha256": "681e20b05dfaa24a809cd9cf79850f20e551029561f746349b5dc99ce3319b60",
+  "model_report": {
+    "weights": "https://download.pytorch.org/models/resnet50-11ad3fa6.pth",
+    "native_width": 2048,
+    "tokens": 49,
+    "encoder_tensor_sha256": "90480ef541dcad7c8717566ceb9f50bc5d09cac898b9c1df678c10b49c475a95",
+    "new_keys": [
+      "ln_vision.projection.bias",
+      "ln_vision.projection.weight"
+    ],
+    "trainable_parameters": 189877694,
+    "adapter_parameters": 2884992,
+    "original_runtime_sha256": "ab27b7634b40bf271957f67311a775bc7d976184311676dcd957eda875ceed66"
+  },
+  "scoring": "Official UniFashion inference; image score primary; released gallery-caption score secondary",
+  "precision": "fp32",
+  "batch_size": 4
+}

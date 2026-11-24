@@ -1,0 +1,33 @@
+{
+  "archive_sha256": "1554b6cdd3d38fb53093b6294d8c8c1b23d25da13ba795c699bbad22534c80f7",
+  "manifest_files_verified": 59,
+  "run_source_files_verified": 8,
+  "checkpoint_tensors_in_export": false,
+  "gpu_scoring_replayed": false,
+  "completion_verification": "See verification.json: recalculated from all per-query records",
+  "experiment_execution_status": "four arms completed; metrics retained",
+  "controlled_backbone_comparison_status": "needs correction of nonvisual parameter tying before causal interpretation",
+  "non_adapter_parameter_deficit_vs_eva": {
+    "resnet50": 23441664,
+    "clip": 23441664,
+    "fashionclip": 23441664
+  },
+  "weight_tying_probe": {
+    "scope": "Tiny synthetic Q-former fixture; uses actual protected upstream class and current load_parent",
+    "original_constructor_ties_embedding_decoder": true,
+    "original_partial_assign_separates_parameters": true,
+    "replacement_tied_before_load": true,
+    "parent_embedding_preserved_after_load": false,
+    "embedding_equals_parent_decoder_after_load": true,
+    "fixture_parent_embedding_value": 2.0,
+    "fixture_parent_decoder_value": 7.0,
+    "fixture_loaded_embedding_value": 7.0,
+    "production_embedding_shape": [
+      30523,
+      768
+    ],
+    "production_embedding_parameters": 23441664,
+    "limitation": "Export contains no checkpoint tensors; actual parent embedding/decoder differences are not measured here."
+  },
+  "interpretation": "Scores are observed results of exported implementations, not proof of intrinsic backbone ranking."
+}

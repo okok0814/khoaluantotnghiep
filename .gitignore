@@ -5,6 +5,13 @@ embeddings/
 !/logs/week42_deepfashion_attribute_retrieval
 !/logs/week43_44_unifashion_completion/
 !/logs/paper_comparisons/
+!/logs/unifashion_backbone_ablation/
+/logs/unifashion_backbone_ablation/**/assets/
+/logs/unifashion_backbone_ablation/**/cache/
+/logs/unifashion_backbone_ablation/**/*.pt
+/logs/unifashion_backbone_ablation/**/*.pth
+/logs/unifashion_backbone_ablation/**/*.zip
+/logs/unifashion_backbone_ablation/**/*.tmp
 /logs/paper_comparisons/**/cache/
 /logs/paper_comparisons/**/chunks/
 /logs/paper_comparisons/**/*.pt

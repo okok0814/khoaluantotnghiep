@@ -1,0 +1,13 @@
+{
+  "experiment_id": "6267cbc39b5ff37e61325a87048ac898830d8d3b436f87ee5ed5435bccbd079e",
+  "backbone": "eva_g",
+  "model_report": {
+    "native_width": 1408,
+    "tokens": 257,
+    "new_keys": [],
+    "weights_sha256": "99d2bb36c6b52c94fe6e2e12373afb27de57ae81378c3d8c53bf0e83b0f4275f",
+    "trainable_parameters": 210434366,
+    "adapter_parameters": 0,
+    "original_runtime_sha256": "ab27b7634b40bf271957f67311a775bc7d976184311676dcd957eda875ceed66"
+  }
+}

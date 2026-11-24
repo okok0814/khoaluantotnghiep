@@ -1,0 +1,87 @@
+{
+  "config": {
+    "backbones": [
+      "eva_g",
+      "resnet50",
+      "clip",
+      "fashionclip"
+    ],
+    "seed": 42,
+    "steps": 9000,
+    "batch_size": 2,
+    "learning_rate": 1e-05,
+    "weight_decay": 0.05,
+    "betas": [
+      0.9,
+      0.98
+    ],
+    "eps": 1e-07,
+    "max_grad_norm": 1.0,
+    "checkpoint_every_steps": 500,
+    "eval_batch_size": 4,
+    "image_size": 224,
+    "target_ratio": 1.25,
+    "max_txt_len": 64,
+    "precision": "fp32",
+    "clip": {
+      "model": "openai/clip-vit-base-patch32",
+      "revision": "main"
+    },
+    "fashionclip": {
+      "model": "patrickjohncyh/fashion-clip",
+      "revision": "7e3ba62ce16b379a1ab479346b66f192e76f51b7"
+    },
+    "description": "Fixed-budget adaptation from original step90000; fresh AdamW, constant LR, frozen visual encoders. Native spatial tokens and a trainable width adapter. EVA-G continues without a new adapter. One seed is exploratory; no convergence or pure architecture-only claim."
+  },
+  "parent_sha256": "1b41d1f442785030c51148b0538097b17fd1aec8b3d7653c0b4829adf448b9e5",
+  "data_audit_sha256": "4715235209dc1b8573217a9bc97c1cc41f76d8cc29e66f2a6b56bb9f4ae21bbe",
+  "assets_manifest_sha256": "6728ad447f435cca7253d7c9c9cd933b6abc25a21930bdf77a74d90bcde4bcec",
+  "batch_plan_sha256": "eb4aef95612c6d544698fa3213248a2958470f853955925620865bfb6a4c2a15",
+  "protocol": {
+    "queries_sha256": "9a574a3d2c194d2a8039f5af638febad67ef945978802e21fda51b17e0a8f2a1",
+    "gallery_sha256": {
+      "dress": "21ff91d53c23859da91bfd49f3acc139b7f3a3dc944fc4e4a80194468cf14bab",
+      "shirt": "b82effbf7352a6f828b38c45eb32e53d726bd4d6fd81d6290c81eeb2c68e3234",
+      "toptee": "ee42b2505275dd7a19b11ddb88c9264aab2d77f4e59b075fb1c7c3095d02f412"
+    },
+    "split": "val",
+    "exclude_reference": true,
+    "ks": [
+      10,
+      50
+    ],
+    "tie_break": "descending score, then official gallery order",
+    "query_text": "Week6 FashionCLIP metadata text; identical raw text for all methods",
+    "aggregation": "per-category, unweighted category macro, query-weighted micro; percentages"
+  },
+  "gallery_captions_sha256": "681e20b05dfaa24a809cd9cf79850f20e551029561f746349b5dc99ce3319b60",
+  "backbone_revisions": {
+    "clip": {
+      "model": "openai/clip-vit-base-patch32",
+      "requested": "main",
+      "revision": "3d74acf9a28c67741b2f4f2ea7635f0aaf6f0268"
+    },
+    "fashionclip": {
+      "model": "patrickjohncyh/fashion-clip",
+      "requested": "7e3ba62ce16b379a1ab479346b66f192e76f51b7",
+      "revision": "7e3ba62ce16b379a1ab479346b66f192e76f51b7"
+    }
+  },
+  "code_sha256": {
+    "scripts/run_unifashion_backbone_ablation.py": "d1b178cdc56b1b5c9d8b0f07f01a1146aa9fba99f5600b9d3f641daa93716408",
+    "src/unifashion_backbone_ablation.py": "1f84d600d34fb5b3a87482cf09b7faff50121fcd0e771355e019d31bc7fc2768",
+    "src/paper_model_adapters.py": "79cf87647c5e9ed43f3b0f0fb01560d9bf8a6f46ad72a0989f10c8eaea4a0b8e",
+    "src/paper_comparison.py": "9253761f8af97fa2a319bc4f83910db658c1db379b092f51bb14ee8044143aea",
+    "src/fashioniq_evaluation.py": "35f524576d37ad9d781d1f1bd9a174b00e58ccafaa16c13a57b5bb9b2ab15485",
+    "src/unifashion_sanity_data.py": "3e2c8b0d47d6632f38526360fce8bf57c111fdbc02f0e26033687e9fe5fad06b",
+    "src/fashioniq_unifashion_dataset.py": "2c252f4297aac573d0e3676e6476a825e611bbe692997b8e2bc9cdffa0b3aa88",
+    "src/unifashion_training.py": "01ba71bc80e0fba5af64f5bba31a16cef7cf54042a5ef013a26ab97e4b745525"
+  },
+  "software": {
+    "torch": "2.11.0+cu128",
+    "torchvision": "0.26.0+cu128",
+    "transformers": "4.36.2",
+    "numpy": "1.26.4",
+    "Pillow": "11.1.0"
+  }
+}

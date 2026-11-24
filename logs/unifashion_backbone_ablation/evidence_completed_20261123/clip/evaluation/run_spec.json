@@ -1,0 +1,26 @@
+{
+  "experiment_id": "6267cbc39b5ff37e61325a87048ac898830d8d3b436f87ee5ed5435bccbd079e",
+  "backbone": "clip",
+  "adaptation_steps": 9000,
+  "samples_seen": 18000,
+  "checkpoint_sha256": "f7909b799eef816d3d8732735f418a3f9a1ae8c91c36ef6086250bdab0c81047",
+  "parent_sha256": "1b41d1f442785030c51148b0538097b17fd1aec8b3d7653c0b4829adf448b9e5",
+  "gallery_captions_sha256": "681e20b05dfaa24a809cd9cf79850f20e551029561f746349b5dc99ce3319b60",
+  "model_report": {
+    "model": "openai/clip-vit-base-patch32",
+    "revision": "3d74acf9a28c67741b2f4f2ea7635f0aaf6f0268",
+    "native_width": 768,
+    "tokens": 50,
+    "encoder_tensor_sha256": "7af067a1a2756ff6d88763a44a8a5902940543c5eb50ab623c3a9b244964bebd",
+    "new_keys": [
+      "ln_vision.projection.bias",
+      "ln_vision.projection.weight"
+    ],
+    "trainable_parameters": 188075454,
+    "adapter_parameters": 1082752,
+    "original_runtime_sha256": "ab27b7634b40bf271957f67311a775bc7d976184311676dcd957eda875ceed66"
+  },
+  "scoring": "Official UniFashion inference; image score primary; released gallery-caption score secondary",
+  "precision": "fp32",
+  "batch_size": 4
+}
