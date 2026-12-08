@@ -25,6 +25,7 @@ embeddings/
 !/logs/week43_attentionfusion_completion_evidence
 !/logs/week45_baseline_SOTA_evidence
 !/logs/week47_text_encoder_fusion_ablation
+!/logs/week49_retrieval_evaluation
 /logs/week43_44_unifashion_completion/**/*.pt
 /logs/week43_44_unifashion_completion/**/*.pth
 /logs/week43_44_unifashion_completion/**/*.zip
