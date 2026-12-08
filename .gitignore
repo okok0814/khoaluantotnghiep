@@ -6,6 +6,7 @@ embeddings/
 !/logs/week43_44_unifashion_completion/
 !/logs/paper_comparisons/
 !/logs/unifashion_backbone_ablation/
+!/logs/fashioniq_recall_at_k/
 /logs/unifashion_backbone_ablation/**/assets/
 /logs/unifashion_backbone_ablation/**/cache/
 /logs/unifashion_backbone_ablation/**/*.pt

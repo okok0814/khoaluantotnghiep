@@ -1,0 +1,20 @@
+{
+  "status": "completed",
+  "task": "Recall@5/10/50 by FashionIQ category",
+  "scope": "original UniFashion FP32 batch2 seed42 step90000; both scoring variants",
+  "split": "val",
+  "queries_per_method": 6016,
+  "methods": [
+    "unifashion_image_score",
+    "unifashion_image_caption_score"
+  ],
+  "ks": [
+    5,
+    10,
+    50
+  ],
+  "new_training": false,
+  "new_gpu_inference": false,
+  "backbone_v2_results_used": false,
+  "fixed_loader_gpu_runs_completed": false
+}

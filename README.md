@@ -1,6 +1,8 @@
 # khoaluantotnghiep
 Recommending Fashion Products Based on Images and Text Descriptions
 
+Recall theo K (08/12/2026): [báo cáo tiếng Việt](logs/fashioniq_recall_at_k/weekly_report.md), [bảng theo danh mục](logs/fashioniq_recall_at_k/recall_at_k.csv), và [script CPU](scripts/report_fashioniq_recall_at_k.py). Tính Recall@5/@10/@50 cho checkpoint UniFashion gốc step90k trên đủ 6.016 validation query, dùng thứ hạng đã kiểm chứng của cả hai cách scoring. Không cần chạy lại Colab; kết quả này không xác nhận bản sửa loader của thí nghiệm ablation backbone.
+
 Conference comparisons (10/11/2026): [weekly report](logs/paper_comparisons/weekly_report.md), [T4 notebook](notebooks/45_11_Conference_Comparisons.ipynb), and [run guide](docs/Conference_Comparisons_Runbook.md). Full-validation comparisons now include matched-image FashionCLIP baselines, three-seed weighted-additive/MLP controls, released CLIP4CIR/SPRC checkpoints and UniFashion initialization. Macro R@10/R@50: MLP **34.75%/56.75%**, CLIP4CIR **40.87%/64.37%**, SPRC **49.88%/71.36%**; final UniFashion **45.14%/68.53%** without gallery-caption scoring and **64.79%/80.64%** with it. The report includes verified tables and paired intervals, excludes teammate fusion results, and does not claim SOTA superiority across unequal caption resources.
 
 Tuần 7 - UniFashion: [notebook sanity đã chạy](notebooks/39_17_UniFashion_Finetune_Sanity.ipynb).
