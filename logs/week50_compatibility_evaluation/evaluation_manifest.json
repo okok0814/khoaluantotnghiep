@@ -1,0 +1,10 @@
+{
+  "model": "patrickjohncyh/fashion-clip",
+  "revision": "7e3ba62ce16b379a1ab479346b66f192e76f51b7",
+  "method": "frozen FashionCLIP + LogisticRegression",
+  "threshold": 0.5,
+  "calibration_sha256": "91206f00a1f8af169b9fe3f662fca2d79c69767344d4028f2e47bebb764331b8",
+  "held_out_sha256": "0c02cf5f309afed6af938bb17410d2cd342fbb26b6b8f99ca5926f7f6923f35f",
+  "status": "completed",
+  "limitation": "baseline mới; không phải mô hình CIR fine-tuned"
+}

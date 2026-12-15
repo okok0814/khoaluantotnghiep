@@ -1,0 +1,10 @@
+{
+  "sha256": "0c02cf5f309afed6af938bb17410d2cd342fbb26b6b8f99ca5926f7f6923f35f",
+  "counts": {
+    "0": 50,
+    "1": 50
+  },
+  "source": "DeepFashion-MultiModal; crop và nhãn do người đánh giá xác nhận",
+  "scope": "held-out đối với baseline mới; chưa xác minh toàn bộ pretraining/CIR",
+  "cir_source_verified": false
+}
