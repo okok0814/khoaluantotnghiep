@@ -1,4 +1,4 @@
-embeddings/
+/embeddings/
 /logs/*
 !/logs/week41_fashioniq_evaluation/
 !/logs/week42_unifashion_tuning/
@@ -27,6 +27,7 @@ embeddings/
 !/logs/week47_text_encoder_fusion_ablation
 !/logs/week49_retrieval_evaluation
 !/logs/week50_compatibility_evaluation
+!/logs/week50_compatibility_scoring
 /logs/week43_44_unifashion_completion/**/*.pt
 /logs/week43_44_unifashion_completion/**/*.pth
 /logs/week43_44_unifashion_completion/**/*.zip

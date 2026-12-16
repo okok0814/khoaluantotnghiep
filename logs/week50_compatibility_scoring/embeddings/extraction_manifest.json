@@ -1,0 +1,42 @@
+{
+  "task": "Week 18 (calendar week 50): compatibility scoring with fine-tuned embeddings",
+  "checkpoint": "best_recall_step90000.pt",
+  "checkpoint_sha256": "1b41d1f442785030c51148b0538097b17fd1aec8b3d7653c0b4829adf448b9e5",
+  "checkpoint_kind": "full_training",
+  "optimizer_steps": 90000,
+  "completed_epochs": 10,
+  "next_epoch_one_based": 11,
+  "completed_batches_in_current_epoch": 0,
+  "planned_epochs": 10,
+  "precision": "fp32",
+  "gpu": "Tesla T4",
+  "torch": "2.6.0+cu124",
+  "encoder": {
+    "image": "extract_target_features: 32 projected Q-former tokens, L2-normalised",
+    "text": "extract_caption_features: projected [CLS], L2-normalised",
+    "max_txt_len": 64,
+    "image_size": 224
+  },
+  "descriptions": "role-specific DeepFashion-MultiModal attributes",
+  "label_files_sha256": {
+    "shape_anno_all.txt": "e49dab1b3d2090c4d76ecdc92d5d39275d2810d557e0ff27d61949221f31e47a",
+    "fabric_ann.txt": "8432387b1ddae205529b4d27ca547220a1c5f5026f5c858dd0d71509f2f38f06",
+    "pattern_ann.txt": "28d1359b2c9582a0a79b12bce9a92331af7ad8065ead6b367d692e0bcd08b34c"
+  },
+  "pair_files_sha256_lf": {
+    "calibration": "91206f00a1f8af169b9fe3f662fca2d79c69767344d4028f2e47bebb764331b8",
+    "held-out": "0c02cf5f309afed6af938bb17410d2cd342fbb26b6b8f99ca5926f7f6923f35f"
+  },
+  "items": 163,
+  "embedding_dim": 256,
+  "query_tokens": 32,
+  "embeddings_sha256": "0a19a1c9c0e105e40699e0011f41c4aa7fbd2629832048740a8c8db58e6010a1",
+  "model_load": {
+    "matched_keys": 338
+  },
+  "code_sha256": {
+    "extract_compatibility_embeddings.py": "a350c3c4802f2b25b090cb2f87024ce249929d5e97583b34ab496c7db1edb2d1",
+    "compatibility_model.py": "33dedd73cd622b6aa4163ad031f5f6116bec5e6c1418af2d637e3ba04401491c"
+  },
+  "encoding_seconds": 30.397866118000138
+}

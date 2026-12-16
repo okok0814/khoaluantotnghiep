@@ -1,0 +1,36 @@
+{
+  "method": "multimodal_logistic",
+  "description": "Chang-inspired: logistic on [s_image, s_text, s_image_text, s_text_image], standardised, C=1, threshold 0.5",
+  "threshold": 0.5,
+  "feature_names": [
+    "s_image",
+    "s_text",
+    "s_image_text",
+    "s_text_image"
+  ],
+  "model": {
+    "kind": "logistic",
+    "C": 1.0,
+    "standardize": true,
+    "mean": [
+      0.44490541940279404,
+      0.3114593288316937,
+      0.21774995764744381,
+      0.19174024550823396
+    ],
+    "scale": [
+      0.11484268379619275,
+      0.1620238117029056,
+      0.10533576006223552,
+      0.11412799361127497
+    ],
+    "coef": [
+      0.3549298060903119,
+      -0.39083468980384084,
+      0.697653467038655,
+      -0.05905636857431983
+    ],
+    "intercept": -0.005485519079572009,
+    "n_iter": 4
+  }
+}

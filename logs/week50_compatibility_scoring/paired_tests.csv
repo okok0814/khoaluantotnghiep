@@ -1,0 +1,5 @@
+method,versus,only_method_correct,only_baseline_correct,mcnemar_exact_p
+multimodal_logistic,fashionclip_logistic_baseline,24,21,0.765991824244793
+image_cosine,fashionclip_logistic_baseline,25,18,0.3603776529357674
+text_cosine,fashionclip_logistic_baseline,29,23,0.48845566937989204
+image_pair_logistic,fashionclip_logistic_baseline,18,20,0.8714146793645341

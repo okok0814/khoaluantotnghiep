@@ -1,0 +1,10 @@
+{
+  "method": "image_cosine",
+  "description": "zero-shot cosine of fine-tuned image embeddings; threshold from calibration",
+  "threshold": 0.34708981288172613,
+  "feature_names": null,
+  "model": {
+    "kind": "threshold",
+    "threshold": 0.34708981288172613
+  }
+}

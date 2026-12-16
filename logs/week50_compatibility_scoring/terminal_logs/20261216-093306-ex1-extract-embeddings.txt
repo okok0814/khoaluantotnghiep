@@ -1,0 +1,54 @@
+[log] 20261216-093306-ex1-extract-embeddings.txt | started 2026-12-16T09:33:06
+[log] command: scripts/extract_compatibility_embeddings.py --checkpoint /content/drive/MyDrive/Thesis/UniFashion/week8/selected_checkpoints/completion/best_recall_step90000.pt --reference-result /content/compatibility_week50/completion_inputs/base/unifashion_image_caption_score.json --pairs-dir /content/compatibility_week50/logs/week50_compatibility_evaluation --crops-dir /content/drive/MyDrive/KHOALUAN/Tuần 50/compatibility_v3/crops --deepfashion-dir /content/drive/MyDrive/KHOALUAN/deepfashion_mm/labels --output /content/drive/MyDrive/Thesis/UniFashion/week8/compatibility_week50/embeddings --batch-size 8
+Items: 163 crops | roles {'top': 84, 'bottom': 79} | splits {'held-out': 100, 'calibration': 63}
+Attributes per description: {1: 1, 2: 9, 3: 100, 4: 53}
+  top    WOMEN-Sweatshirts_Hoodies-id_00001429-03_2_side.jpg -> women's long-sleeve sweatshirt or hoodie with pure-color pattern and knitted fabric
+  top    WOMEN-Blouses_Shirts-id_00000970-02_1_front.jpg -> women's long-sleeve blouse or shirt with lattice pattern and cotton fabric, lapel neckline
+  bottom MEN-Denim-id_00006407-01_7_additional.jpg -> men's long denim bottom with pure-color pattern and denim fabric
+  top    WOMEN-Sweaters-id_00006775-03_3_back.jpg -> women's long-sleeve sweater with pure-color pattern and knitted fabric
+PASS | 163 crop SHA-256 values match crop_review.csv
+Hashing checkpoint...
+PASS | checkpoint SHA-256 1b41d1f442785030c51148b0538097b17fd1aec8b3d7653c0b4829adf448b9e5
+Restored recorded source line endings: /content/compatibility_week50/third_party/UniFashion/src/blip_fine_tune_2.py
+Restored recorded source line endings: /content/compatibility_week50/third_party/UniFashion/src/data_utils.py
+Restored recorded source line endings: /content/compatibility_week50/third_party/UniFashion/src/lavis/common/registry.py
+Restored recorded source line endings: /content/compatibility_week50/third_party/UniFashion/src/lavis/common/dist_utils.py
+Restored recorded source line endings: /content/compatibility_week50/third_party/UniFashion/src/lavis/common/utils.py
+Restored recorded source line endings: /content/compatibility_week50/third_party/UniFashion/src/lavis/common/logger.py
+Restored recorded source line endings: /content/compatibility_week50/third_party/UniFashion/src/lavis/models/base_model.py
+Restored recorded source line endings: /content/compatibility_week50/third_party/UniFashion/src/lavis/models/eva_vit.py
+Restored recorded source line endings: /content/compatibility_week50/third_party/UniFashion/src/lavis/models/clip_vit.py
+Restored recorded source line endings: /content/compatibility_week50/third_party/UniFashion/src/lavis/models/blip2_models/blip2.py
+Restored recorded source line endings: /content/compatibility_week50/third_party/UniFashion/src/lavis/models/blip2_models/Qformer.py
+Restored recorded source line endings: /content/compatibility_week50/third_party/UniFashion/src/lavis/models/blip2_models/blip2_qformer_cir_rerank.py
+Restored recorded source line endings: /content/compatibility_week50/third_party/UniFashion/src/lavis/models/blip_models/blip_outputs.py
+Restored recorded source line endings: /content/compatibility_week50/third_party/UniFashion/src/lavis/configs/models/blip2/blip2_pretrain.yaml
+PASS | original-run fingerprint, config, code and assets
+/usr/local/lib/python3.12/dist-packages/transformers/utils/generic.py:441: FutureWarning: `torch.utils._pytree._register_pytree_node` is deprecated. Please use `torch.utils._pytree.register_pytree_node` instead.
+  _torch_pytree._register_pytree_node(
+/usr/local/lib/python3.12/dist-packages/transformers/utils/generic.py:309: FutureWarning: `torch.utils._pytree._register_pytree_node` is deprecated. Please use `torch.utils._pytree.register_pytree_node` instead.
+  _torch_pytree._register_pytree_node(
+encoded 8/163
+encoded 16/163
+encoded 24/163
+encoded 32/163
+encoded 40/163
+encoded 48/163
+encoded 56/163
+encoded 64/163
+encoded 72/163
+encoded 80/163
+encoded 88/163
+encoded 96/163
+encoded 104/163
+encoded 112/163
+encoded 120/163
+encoded 128/163
+encoded 136/163
+encoded 144/163
+encoded 152/163
+encoded 160/163
+encoded 163/163
+image tokens (163, 32, 256) | text (163, 256) | 30.0s
+EXTRACTION COMPLETED
+[log] finished 2026-12-16T09:37:40

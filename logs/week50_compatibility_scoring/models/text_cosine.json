@@ -1,0 +1,10 @@
+{
+  "method": "text_cosine",
+  "description": "zero-shot cosine of fine-tuned description embeddings; threshold from calibration",
+  "threshold": 0.37429237146648586,
+  "feature_names": null,
+  "model": {
+    "kind": "threshold",
+    "threshold": 0.37429237146648586
+  }
+}

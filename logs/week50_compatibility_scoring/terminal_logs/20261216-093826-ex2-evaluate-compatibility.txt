@@ -1,0 +1,18 @@
+[log] 20261216-093826-ex2-evaluate-compatibility.txt | started 2026-12-16T09:38:26
+[log] command: scripts/evaluate_compatibility_scoring.py --pairs-dir /content/compatibility_week50/logs/week50_compatibility_evaluation --embeddings /content/drive/MyDrive/Thesis/UniFashion/week8/compatibility_week50/embeddings --output /content/drive/MyDrive/Thesis/UniFashion/week8/compatibility_week50 --crops-dir /content/drive/MyDrive/KHOALUAN/Tuần 50/compatibility_v3/crops --report-date 16/12/2026
+Calibration 40 pairs {0: 20, 1: 20} | held-out 100 pairs {0: 50, 1: 50} | items 163
+                               accuracy  accuracy_ci95_low  accuracy_ci95_high  precision  recall     f1  roc_auc  calibration_accuracy
+method                                                                                                                                 
+multimodal_logistic                56.0              46.23               65.33      56.00    56.0  56.00     0.62                  62.5
+image_cosine                       60.0              50.20               69.06      57.58    76.0  65.52     0.67                  62.5
+text_cosine                        59.0              49.20               68.13      62.16    46.0  52.87     0.56                  57.5
+image_pair_logistic                51.0              41.35               60.58      50.94    54.0  52.43     0.55                 100.0
+fashionclip_logistic_baseline      53.0              43.29               62.49      52.54    62.0  56.88     0.54                   NaN
+             method                        versus  only_method_correct  only_baseline_correct  mcnemar_exact_p
+multimodal_logistic fashionclip_logistic_baseline                   24                     21           0.7660
+       image_cosine fashionclip_logistic_baseline                   25                     18           0.3604
+        text_cosine fashionclip_logistic_baseline                   29                     23           0.4885
+image_pair_logistic fashionclip_logistic_baseline                   18                     20           0.8714
+Wrote /content/drive/MyDrive/Thesis/UniFashion/week8/compatibility_week50/weekly_report.md
+EVALUATION COMPLETED
+[log] finished 2026-12-16T09:38:31
