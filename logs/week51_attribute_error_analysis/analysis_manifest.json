@@ -1,0 +1,56 @@
+{
+  "task": "Week 51 DeepFashion-MultiModal attribute error analysis",
+  "student": "Nguyen Ho Vinh Hien - 523H0026",
+  "source_week": 42,
+  "trained_checkpoint_reported": "/content/drive/MyDrive/KHOALUAN/Tuần 41/UniFashionResults_run2/best_monitor.pt",
+  "checkpoint_epoch_reported": 8,
+  "checkpoint_bytes_reverified": false,
+  "input_hashes_checked_against_week42": [
+    "gallery_csv_sha256",
+    "queries_csv_sha256"
+  ],
+  "raw_annotation_files_checked": [
+    "pattern_ann.txt",
+    "fabric_ann.txt",
+    "shape_anno_all.txt"
+  ],
+  "result_source": "retrieval_per_query.csv",
+  "input_sha256": {
+    "/content/drive/MyDrive/KHOALUAN/Tuần 42/DeepFashionAttributeRetrieval/gallery_full.csv": "e34ac40981a088dcd98d3480b3da6169d2632d992bac3c2f71adbbdd8a62a08c",
+    "/content/drive/MyDrive/KHOALUAN/Tuần 42/DeepFashionAttributeRetrieval/queries_full.csv": "d17b419dfb478c5268c3c2da0722b63fccb3f5d750ec51ca0ac48c283fc4a232",
+    "/content/drive/MyDrive/KHOALUAN/Tuần 42/DeepFashionAttributeRetrieval/evaluation_full/retrieval_per_query.csv": "1d36150d0adefa5e253e5e5c4ea3df39a1144db8d37c15faa73b241b78dc6ad8",
+    "/content/drive/MyDrive/KHOALUAN/Tuần 42/DeepFashionAttributeRetrieval/evaluation_full/provenance.json": "2ec5f0363152a827bda5cc2a7b57a7d96d0341768f4d01753d684d8618ebfc25",
+    "/content/drive/MyDrive/KHOALUAN/Tuần 42/DeepFashionAttributeRetrieval/evaluation_full/resume_fingerprint.json": "38ca3abcf9c4ca6b355199c87e6b3fc7070c83887092416c895e577eb7b5c529",
+    "/content/drive/MyDrive/KHOALUAN/Tuần 42/DeepFashionAttributeRetrieval/evaluation_full/status.json": "b342c0b46b029e78b2e2c51939bbb297c45bbd5fd54d85b3809aebc10131ee43",
+    "/content/drive/MyDrive/KHOALUAN/deepfashion_mm/labels/labels/texture/pattern_ann.txt": "28d1359b2c9582a0a79b12bce9a92331af7ad8065ead6b367d692e0bcd08b34c",
+    "/content/drive/MyDrive/KHOALUAN/deepfashion_mm/labels/labels/texture/fabric_ann.txt": "8432387b1ddae205529b4d27ca547220a1c5f5026f5c858dd0d71509f2f38f06",
+    "/content/drive/MyDrive/KHOALUAN/deepfashion_mm/labels/labels/shape/shape_anno_all.txt": "e49dab1b3d2090c4d76ecdc92d5d39275d2810d557e0ff27d61949221f31e47a"
+  },
+  "gallery_size": 41571,
+  "queries": 3000,
+  "retrieval_rows": 6000,
+  "main_score": "image_caption_score",
+  "score_types": [
+    "image_score",
+    "image_caption_score"
+  ],
+  "comparison_tier": "detailed",
+  "min_support": 10,
+  "balanced_repeats": 30,
+  "seed": 42,
+  "color_scope": "official color-pattern labels only, no hue labels",
+  "training_performed": false,
+  "examples": 6,
+  "examples_with_all_images": 5,
+  "status": "completed",
+  "conclusions": [
+    "Thuộc tính lỗi nhiều nhất trên tập chung: Màu/hoa văn (27.97%).",
+    "Màu/hoa văn: Micro Error 29.40% | Macro Error 45.41% | chênh lệch +16.01 điểm %.",
+    "Chất liệu: Micro Error 12.07% | Macro Error 19.36% | chênh lệch +7.29 điểm %.",
+    "Độ dài tay áo: Micro Error 4.60% | Macro Error 18.29% | chênh lệch +13.68 điểm %.",
+    "Kiểu cổ áo: Micro Error 7.16% | Macro Error 20.58% | chênh lệch +13.42 điểm %.",
+    "Chênh lệch và tương quan chỉ cho thấy mối liên hệ với phân bố lớp trong gallery và truy vấn đánh giá, không chứng minh nguyên nhân hay mất cân bằng tập huấn luyện FashionIQ.",
+    "Màu/hoa văn là nhóm nhãn color annotation chính thức, không phải các màu đỏ, xanh, đen.",
+    "Ví dụ có đủ ảnh: 5/6."
+  ]
+}

@@ -1,0 +1,9 @@
+score_type,attribute,group,attribute_vi,queries,known_top1,unknown_top1,unknown_top1_pct,top1_error_known_pct,same_group_known_n,top1_error_same_group_pct,common_known_n,top1_error_common_pct,attribute_hit10_pct,attribute_hit50_pct,full_hit10_pct
+image_caption_score,upper_pattern,Màu/hoa văn,Màu/hoa văn,1000,1000,0,0.0,29.400000000000006,548,25.0,858,27.97202797202797,78.5,93.2,65.5
+image_caption_score,upper_fabric,Chất liệu,Chất liệu,1000,1000,0,0.0,12.4,548,8.75912408759124,858,12.121212121212121,85.5,95.6,65.5
+image_caption_score,neckline,Kiểu dáng,Kiểu cổ áo,1000,858,142,14.200000000000001,7.692307692307687,471,5.307855626326963,858,7.692307692307687,82.69999999999999,94.89999999999999,65.5
+image_caption_score,sleeve,Kiểu dáng,Độ dài tay áo,1000,1000,0,0.0,4.700000000000005,548,4.379562043795615,858,5.128205128205132,86.8,96.3,65.5
+image_score,upper_pattern,Màu/hoa văn,Màu/hoa văn,1000,1000,0,0.0,39.900000000000006,548,36.31386861313869,609,36.94581280788177,69.8,87.3,41.8
+image_score,neckline,Kiểu dáng,Kiểu cổ áo,1000,609,391,39.1,27.093596059113302,346,23.699421965317924,609,27.093596059113302,67.9,86.7,41.8
+image_score,upper_fabric,Chất liệu,Chất liệu,1000,1000,0,0.0,22.7,548,17.15328467153284,609,21.83908045977011,81.5,92.7,41.8
+image_score,sleeve,Kiểu dáng,Độ dài tay áo,1000,998,2,0.20000000000000018,12.424849699398798,546,11.904761904761907,609,15.106732348111663,82.0,93.7,41.8

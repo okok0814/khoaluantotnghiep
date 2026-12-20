@@ -28,6 +28,7 @@
 !/logs/week49_retrieval_evaluation
 !/logs/week50_compatibility_evaluation
 !/logs/week50_compatibility_scoring
+!/logs/week51_attribute_error_analysis
 /logs/week43_44_unifashion_completion/**/*.pt
 /logs/week43_44_unifashion_completion/**/*.pth
 /logs/week43_44_unifashion_completion/**/*.zip
