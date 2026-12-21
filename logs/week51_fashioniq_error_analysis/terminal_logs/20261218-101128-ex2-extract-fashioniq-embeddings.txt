@@ -1,0 +1,36 @@
+# log: 20261218-101128-ex2-extract-fashioniq-embeddings.txt
+Sampling summary: total=3149 | by group={'stratified_exclusive': 3000, 'category_overlap': 121, 'error_case_extra': 28} | by category={'shirt': 1011, 'toptee': 1011, 'dress': 1006, 'shirt+toptee': 121}
+PASS | verified 3149 FashionIQ image paths
+Hashing step90000 checkpoint...
+PASS | checkpoint SHA-256 1b41d1f442785030c51148b0538097b17fd1aec8b3d7653c0b4829adf448b9e5
+Restored recorded source line endings: /content/error_analysis_week51/third_party/UniFashion/src/blip_fine_tune_2.py
+Restored recorded source line endings: /content/error_analysis_week51/third_party/UniFashion/src/data_utils.py
+Restored recorded source line endings: /content/error_analysis_week51/third_party/UniFashion/src/lavis/common/registry.py
+Restored recorded source line endings: /content/error_analysis_week51/third_party/UniFashion/src/lavis/common/dist_utils.py
+Restored recorded source line endings: /content/error_analysis_week51/third_party/UniFashion/src/lavis/common/utils.py
+Restored recorded source line endings: /content/error_analysis_week51/third_party/UniFashion/src/lavis/common/logger.py
+Restored recorded source line endings: /content/error_analysis_week51/third_party/UniFashion/src/lavis/models/base_model.py
+Restored recorded source line endings: /content/error_analysis_week51/third_party/UniFashion/src/lavis/models/eva_vit.py
+Restored recorded source line endings: /content/error_analysis_week51/third_party/UniFashion/src/lavis/models/clip_vit.py
+Restored recorded source line endings: /content/error_analysis_week51/third_party/UniFashion/src/lavis/models/blip2_models/blip2.py
+Restored recorded source line endings: /content/error_analysis_week51/third_party/UniFashion/src/lavis/models/blip2_models/Qformer.py
+Restored recorded source line endings: /content/error_analysis_week51/third_party/UniFashion/src/lavis/models/blip2_models/blip2_qformer_cir_rerank.py
+Restored recorded source line endings: /content/error_analysis_week51/third_party/UniFashion/src/lavis/models/blip_models/blip_outputs.py
+Restored recorded source line endings: /content/error_analysis_week51/third_party/UniFashion/src/lavis/configs/models/blip2/blip2_pretrain.yaml
+PASS | original-run fingerprint, config, code and assets
+/usr/local/lib/python3.12/dist-packages/transformers/utils/generic.py:441: FutureWarning: `torch.utils._pytree._register_pytree_node` is deprecated. Please use `torch.utils._pytree.register_pytree_node` instead.
+  _torch_pytree._register_pytree_node(
+/usr/local/lib/python3.12/dist-packages/transformers/utils/generic.py:309: FutureWarning: `torch.utils._pytree._register_pytree_node` is deprecated. Please use `torch.utils._pytree.register_pytree_node` instead.
+  _torch_pytree._register_pytree_node(
+encoded 320/3149 (6.3 img/s)
+encoded 640/3149 (5.8 img/s)
+encoded 960/3149 (5.7 img/s)
+encoded 1280/3149 (5.6 img/s)
+encoded 1600/3149 (5.5 img/s)
+encoded 1920/3149 (5.5 img/s)
+encoded 2240/3149 (5.5 img/s)
+encoded 2560/3149 (5.5 img/s)
+encoded 2880/3149 (5.4 img/s)
+encoded 3149/3149 (5.4 img/s)
+Extracted embeddings (3149, 256) in 579.3s
+EXTRACTION COMPLETED

@@ -1,0 +1,6 @@
+bucket,count,share_pct
+wrong_attribute_proxy,3197,96.84943956376856
+ambiguous_or_other_proxy,55,1.6661617691608603
+wrong_subcategory_proxy,29,0.878521660102999
+visually_similar_plausible_alt_proxy,15,0.45440775522568916
+visually_similar_ref_inertia_proxy,5,0.1514692517418964

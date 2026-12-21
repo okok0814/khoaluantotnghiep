@@ -1,0 +1,13 @@
+# log: 20261218-102517-ex3-visualize-embeddings.txt
+Loaded 3149 embeddings dim=256 | exclusive=3000 | overlap=121
+256-D Cosine Silhouette: overall=0.2035 | by_cat={'dress': 0.3184817593196931, 'shirt': 0.16074868756993976, 'toptee': 0.13133523139873432}
+LOO 1-NN accuracy=90.20% | per_class={'dress': 0.962, 'shirt': 0.887, 'toptee': 0.857}
+LOO 5-NN accuracy=91.80% | per_class={'dress': 0.966, 'shirt': 0.935, 'toptee': 0.853}
+LOO 15-NN accuracy=92.87% | per_class={'dress': 0.967, 'shirt': 0.964, 'toptee': 0.855}
+Overlap (shirt∩toptee, n=121): 15-NN={'dress': 0, 'shirt': 107, 'toptee': 14} | centroid={'dress': 0, 'shirt': 108, 'toptee': 13}
+Running t-SNE (perplexity=30.0, metric=cosine, seed=42)...
+Running UMAP (n_neighbors=15, min_dist=0.1, metric=cosine, seed=42)...
+/usr/local/lib/python3.12/dist-packages/umap/umap_.py:1952: UserWarning: n_jobs value 1 overridden to 1 by setting random_state. Use no seed for parallelism.
+  warn(
+2D Trustworthiness (k=15, cosine): t-SNE=0.9821 | UMAP=0.9692
+Wrote t-SNE/UMAP figures and cluster metrics to /content/drive/MyDrive/Thesis/UniFashion/week8/error_analysis_week51

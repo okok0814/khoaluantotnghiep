@@ -1,0 +1,147 @@
+{
+  "task": "Week 19 (calendar week 51): FashionIQ embedding visualization (t-SNE / UMAP)",
+  "extraction": {
+    "checkpoint": "best_recall_step90000.pt",
+    "checkpoint_sha256": "1b41d1f442785030c51148b0538097b17fd1aec8b3d7653c0b4829adf448b9e5",
+    "embeddings_sha256": "9c4472ee61cdfc0bcf6457912c152de546c0dc6b2467740c21239ccfd6c61fc8",
+    "embedding_dim": 256,
+    "exclusive_items": 3000,
+    "overlap_items": 121
+  },
+  "projection_params": {
+    "seed": 42,
+    "tsne_perplexity": 30.0,
+    "umap_neighbors": 15,
+    "umap_min_dist": 0.1,
+    "metric": "cosine"
+  },
+  "cluster_stats": {
+    "silhouette_overall": 0.2035218927627891,
+    "silhouette_by_category": {
+      "dress": 0.3184817593196931,
+      "shirt": 0.16074868756993976,
+      "toptee": 0.13133523139873432
+    },
+    "centroid_cosine_similarity": {
+      "dress": {
+        "dress": 0.9999998807907104,
+        "shirt": 0.2886582314968109,
+        "toptee": 0.4871940314769745
+      },
+      "shirt": {
+        "dress": 0.2886582314968109,
+        "shirt": 1.0,
+        "toptee": 0.6138940453529358
+      },
+      "toptee": {
+        "dress": 0.4871940314769745,
+        "shirt": 0.6138940453529358,
+        "toptee": 1.0000001192092896
+      }
+    },
+    "intra_category_cosine_mean": 0.3873576025168101,
+    "intra_category_cosine_by_category": {
+      "dress": 0.4572323262691498,
+      "shirt": 0.34534952044487,
+      "toptee": 0.3594909608364105
+    },
+    "inter_category_cosine_mean": 0.17646642525990805,
+    "separation_margin": 0.21089117725690207
+  },
+  "knn": {
+    "1": {
+      "accuracy": 0.902,
+      "per_class_accuracy": {
+        "dress": 0.962,
+        "shirt": 0.887,
+        "toptee": 0.857
+      },
+      "confusion_matrix": [
+        [
+          962,
+          5,
+          33
+        ],
+        [
+          1,
+          887,
+          112
+        ],
+        [
+          35,
+          108,
+          857
+        ]
+      ]
+    },
+    "5": {
+      "accuracy": 0.918,
+      "per_class_accuracy": {
+        "dress": 0.966,
+        "shirt": 0.935,
+        "toptee": 0.853
+      },
+      "confusion_matrix": [
+        [
+          966,
+          3,
+          31
+        ],
+        [
+          0,
+          935,
+          65
+        ],
+        [
+          27,
+          120,
+          853
+        ]
+      ]
+    },
+    "15": {
+      "accuracy": 0.9286666666666666,
+      "per_class_accuracy": {
+        "dress": 0.967,
+        "shirt": 0.964,
+        "toptee": 0.855
+      },
+      "confusion_matrix": [
+        [
+          967,
+          4,
+          29
+        ],
+        [
+          0,
+          964,
+          36
+        ],
+        [
+          24,
+          121,
+          855
+        ]
+      ]
+    }
+  },
+  "overlap_analysis": {
+    "count": 121,
+    "knn_k": 15,
+    "knn_counts": {
+      "dress": 0,
+      "shirt": 107,
+      "toptee": 14
+    },
+    "nearest_centroid_counts": {
+      "dress": 0,
+      "shirt": 108,
+      "toptee": 13
+    }
+  },
+  "trustworthiness": {
+    "k": 15,
+    "tsne": 0.9820844325010264,
+    "umap": 0.9692019557347068
+  }
+}

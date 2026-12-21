@@ -1,0 +1,13 @@
+backbone,reference,scoring,metric,estimate,lower95,upper95,replicates,seed,unit
+resnet50,eva_g,image_score,Recall@10,-28.56349203179517,-29.906447598537685,-27.179587678330634,5000,42,paired category-stratified query
+resnet50,eva_g,image_score,Recall@50,-34.611672544738,-36.09825157490969,-33.16329088277328,5000,42,paired category-stratified query
+clip,eva_g,image_score,Recall@10,-23.62275136741867,-24.986662794916704,-22.29004729297733,5000,42,paired category-stratified query
+clip,eva_g,image_score,Recall@50,-25.436930019123537,-26.857551329948173,-24.02598847294918,5000,42,paired category-stratified query
+fashionclip,eva_g,image_score,Recall@10,-18.639407541134496,-19.99061098164799,-17.309045745793373,5000,42,paired category-stratified query
+fashionclip,eva_g,image_score,Recall@50,-17.885229416947166,-19.245362405959018,-16.498232082764122,5000,42,paired category-stratified query
+resnet50,eva_g,image_caption_score,Recall@10,-22.860576085870456,-24.17464200502171,-21.54205267239834,5000,42,paired category-stratified query
+resnet50,eva_g,image_caption_score,Recall@50,-17.259519540664463,-18.402788994556662,-16.137608581320777,5000,42,paired category-stratified query
+clip,eva_g,image_caption_score,Recall@10,-17.61403936732776,-18.89604311239184,-16.345565209428873,5000,42,paired category-stratified query
+clip,eva_g,image_caption_score,Recall@50,-12.95585783378819,-14.02784343610809,-11.833956354271638,5000,42,paired category-stratified query
+fashionclip,eva_g,image_caption_score,Recall@10,-11.712852772762753,-12.919784126221687,-10.545837271759048,5000,42,paired category-stratified query
+fashionclip,eva_g,image_caption_score,Recall@50,-8.235309466538613,-9.224806938263093,-7.245210218592294,5000,42,paired category-stratified query

@@ -1,0 +1,44 @@
+{
+  "task": "Week 19 (calendar week 51): FashionIQ validation embeddings for t-SNE/UMAP",
+  "checkpoint": "best_recall_step90000.pt",
+  "checkpoint_sha256": "1b41d1f442785030c51148b0538097b17fd1aec8b3d7653c0b4829adf448b9e5",
+  "checkpoint_kind": "full_training",
+  "optimizer_steps": 90000,
+  "completed_epochs": 10,
+  "next_epoch_one_based": 11,
+  "completed_batches_in_current_epoch": 0,
+  "planned_epochs": 10,
+  "precision": "fp32",
+  "gpu": "Tesla T4",
+  "torch": "2.6.0+cu124",
+  "encoder": {
+    "method": "extract_target_features -> mean over 32 projected Q-Former tokens -> L2-normalize",
+    "embedding_dim": 256,
+    "image_size": 224
+  },
+  "sampling": {
+    "per_category_exclusive": 1000,
+    "seed": 42,
+    "total_items": 3149,
+    "group_counts": {
+      "stratified_exclusive": 3000,
+      "category_overlap": 121,
+      "error_case_extra": 28
+    },
+    "category_counts": {
+      "shirt": 1011,
+      "toptee": 1011,
+      "dress": 1006,
+      "shirt+toptee": 121
+    }
+  },
+  "embeddings_sha256": "9c4472ee61cdfc0bcf6457912c152de546c0dc6b2467740c21239ccfd6c61fc8",
+  "model_load": {
+    "matched_keys": 338
+  },
+  "code_sha256": {
+    "extract_fashioniq_error_embeddings.py": "b4814e26e381888310b77db96c712e53e37c5b0e1466a5915a0e048df26e146f",
+    "fashioniq_error_analysis.py": "d5ce45da516420b2be12e70d10381a21363eccb9c49cc0f024721352d91cc87d"
+  },
+  "encoding_seconds": 579.3300493249999
+}

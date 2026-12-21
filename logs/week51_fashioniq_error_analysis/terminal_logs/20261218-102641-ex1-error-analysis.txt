@@ -1,0 +1,11 @@
+# log: 20261218-102641-ex1-error-analysis.txt
+Loaded image_score (6016) & image_caption_score (6016) queries
+Gallery counts: {'dress': 3817, 'shirt': 6346, 'toptee': 5373} | unique=15415 | overlaps={'dress__shirt': 0, 'dress__toptee': 0, 'shirt__toptee': 121}
+Visual similarity bank: UniFashion step 90.000 (256-D Q-Former mean) (3149 items)
+ERROR ANALYSIS SUMMARY:
+  dress   | miss@10=1221/2017 (60.54%) | miss@50=34.66% | median_rank_miss10=67.0
+  shirt   | miss@10=1058/2038 (51.91%) | miss@50=32.73% | median_rank_miss10=83.0
+  toptee  | miss@10=1022/1961 (52.12%) | miss@50=27.03% | median_rank_miss10=56.5
+  overall | miss@10=3301/6016 (54.87%) | miss@50=31.52% | median_rank_miss10=68.0
+PROXY TAXONOMY (Miss@10): {'wrong_attribute_proxy': 3197, 'ambiguous_or_other_proxy': 55, 'wrong_subcategory_proxy': 29, 'visually_similar_plausible_alt_proxy': 15, 'visually_similar_ref_inertia_proxy': 5}
+Wrote error analysis artifacts to /content/drive/MyDrive/Thesis/UniFashion/week8/error_analysis_week51

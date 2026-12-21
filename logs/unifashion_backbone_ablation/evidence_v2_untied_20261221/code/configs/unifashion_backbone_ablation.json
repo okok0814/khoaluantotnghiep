@@ -1,0 +1,20 @@
+{
+  "backbones": ["eva_g", "resnet50", "clip", "fashionclip"],
+  "seed": 42,
+  "steps": 9000,
+  "batch_size": 2,
+  "learning_rate": 0.00001,
+  "weight_decay": 0.05,
+  "betas": [0.9, 0.98],
+  "eps": 1e-7,
+  "max_grad_norm": 1.0,
+  "checkpoint_every_steps": 500,
+  "eval_batch_size": 4,
+  "image_size": 224,
+  "target_ratio": 1.25,
+  "max_txt_len": 64,
+  "precision": "fp32",
+  "clip": {"model": "openai/clip-vit-base-patch32", "revision": "3d74acf9a28c67741b2f4f2ea7635f0aaf6f0268"},
+  "fashionclip": {"model": "patrickjohncyh/fashion-clip", "revision": "7e3ba62ce16b379a1ab479346b66f192e76f51b7"},
+  "description": "Fixed-budget adaptation from original step90000; fresh AdamW, constant LR, frozen visual encoders. Native spatial tokens and a trainable width adapter. EVA-G continues without a new adapter. One seed is exploratory; no convergence or pure architecture-only claim."
+}

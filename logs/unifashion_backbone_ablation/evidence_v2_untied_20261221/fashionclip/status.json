@@ -1,0 +1,11 @@
+{
+  "status": "training_completed",
+  "completed_steps": 9000,
+  "planned_steps": 9000,
+  "samples_seen": 18000,
+  "parent_steps": 90000,
+  "checkpoint": "last.pt",
+  "checkpoint_sha256": "5435478b0e265a5106880bb9b825050a0ec1b23924d1f5e46eadb81b09e3f0e8",
+  "training_history_sha256": "7d176ea20fce4c960007620f4691f49057fc827b772aab62d1cb1a65b258b19d",
+  "experiment_id": "ca984a160321149cfed9f9b58e46c27b30a66c5195039eed497928662cb942c0"
+}

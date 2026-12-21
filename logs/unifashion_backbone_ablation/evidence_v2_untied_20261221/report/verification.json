@@ -1,0 +1,32 @@
+{
+  "all_four_evaluated": true,
+  "experiment_id": "ca984a160321149cfed9f9b58e46c27b30a66c5195039eed497928662cb942c0",
+  "progress": [
+    {
+      "backbone": "eva_g",
+      "saved_steps": 9000,
+      "planned_steps": 9000,
+      "status": "evaluated"
+    },
+    {
+      "backbone": "resnet50",
+      "saved_steps": 9000,
+      "planned_steps": 9000,
+      "status": "evaluated"
+    },
+    {
+      "backbone": "clip",
+      "saved_steps": 9000,
+      "planned_steps": 9000,
+      "status": "evaluated"
+    },
+    {
+      "backbone": "fashionclip",
+      "saved_steps": 9000,
+      "planned_steps": 9000,
+      "status": "evaluated"
+    }
+  ],
+  "checks": "status/source identities, file SHA256, all query identities, ranks/top50, Recall recalculation",
+  "limitation": "No replay of GPU scoring; no training-seed confidence interval"
+}

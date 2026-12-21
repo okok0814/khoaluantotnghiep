@@ -1,0 +1,14 @@
+{
+  "checkpoint_sha256": "1b41d1f442785030c51148b0538097b17fd1aec8b3d7653c0b4829adf448b9e5",
+  "embedding_shape": [
+    30523,
+    768
+  ],
+  "decoder_shape": [
+    30523,
+    768
+  ],
+  "embedding_equals_decoder": false,
+  "max_abs_difference": 0.8072876930236816,
+  "loader_version": "v2_separate_decoder_exact_tensor_check"
+}

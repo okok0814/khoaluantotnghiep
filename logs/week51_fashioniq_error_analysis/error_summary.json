@@ -1,0 +1,122 @@
+{
+  "task": "Week 19 (calendar week 51): FashionIQ error analysis",
+  "report_date": "18/12/2026",
+  "inputs": {
+    "image_score_csv": "logs/week43_44_unifashion_completion/evidence_completed_20261102/final_results/unifashion_image_score_per_query.csv",
+    "image_score_sha256": "e4d092059e2e6cc4611f066f14b61c2518badd54a3efc0d0950f357ef5715059",
+    "caption_score_sha256": "15ed610e35fa4c2e359458e3c266d21c31a1dd7a9db0a1e5dabdce3239671c66"
+  },
+  "visual_similarity_source": "UniFashion step 90.000 (256-D Q-Former mean)",
+  "gallery_overlaps": {
+    "counts": {
+      "dress": 3817,
+      "shirt": 6346,
+      "toptee": 5373
+    },
+    "unique_total": 15415,
+    "overlap_counts": {
+      "dress__shirt": 0,
+      "dress__toptee": 0,
+      "shirt__toptee": 121
+    }
+  },
+  "by_category": [
+    {
+      "category": "dress",
+      "queries": 2017,
+      "hit_at_10": 796,
+      "miss_at_10": 1221,
+      "miss_at_10_pct": 60.53544868616758,
+      "miss_at_50": 699,
+      "miss_at_50_pct": 34.65542885473475,
+      "hit_at_1_pct": 12.890431333663857,
+      "median_rank_all": 21.0,
+      "median_rank_miss10": 67.0,
+      "cap_miss_at_10": 702,
+      "cap_miss_at_10_pct": 34.80416460089241,
+      "both_miss_at_10": 661,
+      "fixed_by_gallery_caption": 560
+    },
+    {
+      "category": "shirt",
+      "queries": 2038,
+      "hit_at_10": 980,
+      "miss_at_10": 1058,
+      "miss_at_10_pct": 51.913640824337584,
+      "miss_at_50": 667,
+      "miss_at_50_pct": 32.72816486751717,
+      "hit_at_1_pct": 18.400392541707554,
+      "median_rank_all": 12.0,
+      "median_rank_miss10": 83.0,
+      "cap_miss_at_10": 790,
+      "cap_miss_at_10_pct": 38.763493621197256,
+      "both_miss_at_10": 716,
+      "fixed_by_gallery_caption": 342
+    },
+    {
+      "category": "toptee",
+      "queries": 1961,
+      "hit_at_10": 939,
+      "miss_at_10": 1022,
+      "miss_at_10_pct": 52.116267210606836,
+      "miss_at_50": 530,
+      "miss_at_50_pct": 27.027027027027028,
+      "hit_at_1_pct": 17.644059153493117,
+      "median_rank_all": 12.0,
+      "median_rank_miss10": 56.5,
+      "cap_miss_at_10": 629,
+      "cap_miss_at_10_pct": 32.075471698113205,
+      "both_miss_at_10": 587,
+      "fixed_by_gallery_caption": 435
+    },
+    {
+      "category": "overall",
+      "queries": 6016,
+      "hit_at_10": 2715,
+      "miss_at_10": 3301,
+      "miss_at_10_pct": 54.870345744680854,
+      "miss_at_50": 1896,
+      "miss_at_50_pct": 31.51595744680851,
+      "hit_at_1_pct": 16.306515957446805,
+      "median_rank_all": 15.0,
+      "median_rank_miss10": 68.0,
+      "cap_miss_at_10": 2121,
+      "cap_miss_at_10_pct": 35.25598404255319,
+      "both_miss_at_10": 1964,
+      "fixed_by_gallery_caption": 1337
+    }
+  ],
+  "proxy_taxonomy_miss10": [
+    {
+      "bucket": "wrong_attribute_proxy",
+      "count": 3197,
+      "share_pct": 96.84943956376856
+    },
+    {
+      "bucket": "ambiguous_or_other_proxy",
+      "count": 55,
+      "share_pct": 1.6661617691608603
+    },
+    {
+      "bucket": "wrong_subcategory_proxy",
+      "count": 29,
+      "share_pct": 0.878521660102999
+    },
+    {
+      "bucket": "visually_similar_plausible_alt_proxy",
+      "count": 15,
+      "share_pct": 0.45440775522568916
+    },
+    {
+      "bucket": "visually_similar_ref_inertia_proxy",
+      "count": 5,
+      "share_pct": 0.1514692517418964
+    }
+  ],
+  "annotated_cases_count": 8,
+  "annotated_cases_by_type": {
+    "wrong_attribute": 3,
+    "visually_similar_wrong": 3,
+    "wrong_subcategory": 2
+  }
+}
