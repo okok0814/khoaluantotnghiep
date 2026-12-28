@@ -1,0 +1,25 @@
+﻿week,file,description,sha256,scope,source
+47,tables/week47_ablation.csv,Bảng so sánh Recall@10 và Recall@50 của 6 cấu hình,41cc3e5288d37fe99bc793cff637560f28d5c8afcac4a1e2cf973c3817603093,Tổng hợp,Tính từ file kết quả đã đọc
+47,figures/week47_ablation.png,Biểu đồ Recall của 6 cấu hình,f7677ae8fbc9024c3e33990fec6b021c18ce4ca0596dd80420ba30c01feca204,Tổng hợp,Vẽ từ file kết quả đã đọc
+47,tables/week47_fusion_gain.csv,"Chênh lệch Attention-Gated so với Concat, điểm phần trăm",18d8317b3f3fa562c4d4ee474d1a3a29d40af9c85f422609f38bf6452e8fcf4b,Tổng hợp,Tính từ file kết quả đã đọc
+49,tables/week49_macro_metrics.csv,"Bảng Macro Recall, mAP và NDCG của 6 cấu hình",fb4fa2fea4ab957a59a85b39c1366612860db87ffb7dc0d428730a0bb953fcbd,Tổng hợp,Tính từ file kết quả đã đọc
+49,tables/week49_category_metrics.csv,Bảng chỉ số xếp hạng theo 3 danh mục,7a28fecaeaf5eb70afbb43ffc00e5e0efa37e919f74adb0ca55dfe24633f2117,Tổng hợp,Tính từ file kết quả đã đọc
+49,tables/week49_fusion_gain.csv,Chênh lệch các chỉ số khi đổi từ Concat sang Attention-Gated,115ac2324df17c2b3e32636270237ae05d474b0496340c54be64e4d50c8d826c,Tổng hợp,Tính từ file kết quả đã đọc
+49,figures/week49_recall.png,Biểu đồ Macro Recall,43c2b51e34c56a4f77e8b9293a69722869dcb36ccf4546b8ac820ac1e222e015,Tổng hợp,Vẽ từ file kết quả đã đọc
+49,figures/week49_ranking.png,Biểu đồ mAP và NDCG,7d423d028deed177e061d13c068a197c689f75f713a0d8c082956f7831d782c0,Tổng hợp,Vẽ từ file kết quả đã đọc
+47/49,tables/recall_crosscheck_47_49.csv,Đối chiếu Recall đã lưu của Tuần 47 và 49,56930db6f9aa89d0a586e094da86a4c2600ece1d98d5018ddc35bad464766cc5,Tổng hợp,Tính từ file kết quả đã đọc
+50,tables/week50_split_summary.csv,Số cặp calibration và held-out theo nhãn,d4d58d3d9c2a06019577a40c7f7a7945de518c900a33b935b575e38a46bf284d,Tổng hợp,Tính từ file kết quả đã đọc
+50,tables/week50_compatibility_metrics.csv,Kết quả baseline trên held-out (%),5f9c888fc31f7cdfd8135a632cb27f68a1d4ec41b4a9034948adbc3b0c098039,Tổng hợp,Tính từ file kết quả đã đọc
+50,tables/week50_confusion_counts.csv,Ma trận nhầm lẫn từ dự đoán đã lưu,c72d05e546f09650007f0d006f0b234b0062a1c3170c0fb68b357fccc41bebeb,Tổng hợp,Tính từ file kết quả đã đọc
+50,figures/week50_confusion_matrix.png,Ma trận nhầm lẫn của baseline FashionCLIP + Logistic Regression,edf8b264d092ffdb12dd0ab58b809688cd265ec4c808cadc7df4d60cfc474407,Tổng hợp,Vẽ từ file kết quả đã đọc
+51,tables/week51_attribute_summary.csv,Tỷ lệ lỗi cả hai cách tính điểm và số mẫu chung,7a968236d4bde81349ab93d4641851d03273f328f135305b4ed2fe944785702f,Tổng hợp,Tính từ file kết quả đã đọc
+51,tables/week51_class_imbalance.csv,"Micro/Macro Error trên các lớp đủ mẫu, điểm ảnh và caption",9714fca97279a596425c9f2dc4eea82697535443f9367455eeb0d1a5f8f458d6,Tổng hợp,Tính từ file kết quả đã đọc
+51,tables/week51_error_by_class.csv,Tỷ lệ lỗi theo lớp và số mẫu,8cc593e6be0abdc1ca57b29ef06bde6bbac3d9f244e5a837176d0d6704f5c286,Tổng hợp,Tính từ file kết quả đã đọc
+51,tables/week51_error_case_summary.csv,Mô tả các trường hợp lỗi có ảnh đầy đủ,4457bff47c47fa74e7e1f05fb9c863a98f690032a4d512711a441a5d5bff77a4,Tổng hợp,Tính từ file kết quả đã đọc
+51,figures/week51_attribute_error.png,Tỷ lệ lỗi Top 1 trên tập chung có đủ 4 nhãn,9e587f0e01a443a55c16587588e667fc827c7d5fd497480499d538a297dcd6fa,Tổng hợp,Vẽ từ file kết quả đã đọc
+51,figures/week51_micro_macro.png,So sánh Micro và Macro Error,21c0b70ecceb651f7f51d523cc401aa48952b56850e21e8b5efee4ec148005ea,Tổng hợp,Vẽ từ file kết quả đã đọc
+51,figures/week51_class_distribution.png,Phân bố lớp và tỷ lệ lỗi,8fe4cc89fc9d67b4b46e091eb256889a11b2bdc8f3fb21d609bc8ce1a22c5cca,Tổng hợp,/content/drive/MyDrive/KHOALUAN/Tuần 51/AttributeErrorAnalysis/class_imbalance_chart.png
+51,figures/week51_attribute_confusion.png,Ma trận nhầm lẫn theo thuộc tính,5cca825d720bd5c827754e269dbfb625b8e1e0bb7fd7926a908378953a47cb2f,Tổng hợp,/content/drive/MyDrive/KHOALUAN/Tuần 51/AttributeErrorAnalysis/attribute_confusion_matrix.png
+51,minh_chung_rieng/error_examples_01.png,"Ví dụ lỗi có chú thích, có thể chứa trường hợp thiếu ảnh",0b7b14ba3dd2f7fac76c37e4a787a6b6c775aafa824c3a8dbdb9abd0c69d22a8,Chỉ dùng riêng,/content/drive/MyDrive/KHOALUAN/Tuần 51/AttributeErrorAnalysis/error_examples_01.png
+51,minh_chung_rieng/error_examples_02.png,"Ví dụ lỗi có chú thích, có thể chứa trường hợp thiếu ảnh",102b62873747391a3d639220ec4d1e66bef0f8bc9512367544e5324cb7cb5026,Chỉ dùng riêng,/content/drive/MyDrive/KHOALUAN/Tuần 51/AttributeErrorAnalysis/error_examples_02.png
+52,tables/week52_task_checklist.csv,Trạng thái tổng hợp phần việc của Hiển,1ae4ffa1099e91a99d889743ec7fd992b7b9c529f7f43585f9d74db7e864de00,Tổng hợp,Tính từ file kết quả đã đọc

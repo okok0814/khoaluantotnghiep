@@ -1,0 +1,5 @@
+﻿week,task,status,detail
+47,Ablation bộ mã hóa văn bản và kết hợp,Đã tổng hợp,"Đủ 6 cấu hình, số liệu được kiểm tra phạm vi và thứ tự Recall."
+49,"Đánh giá Recall, mAP và NDCG",Đã tổng hợp,"Đủ 6 cấu hình, 18 hàng theo danh mục, Macro khớp các bảng chi tiết."
+50,Tập held-out và baseline tương thích,Đã tổng hợp,"Đã kiểm tra 100 cặp held-out, 40 cặp calibration, manifest và các chỉ số tính lại từ dự đoán."
+51,Phân tích lỗi thuộc tính và mất cân bằng lớp,Đã tổng hợp,"Đủ bảng lỗi, phân tích mất cân bằng và 5 ví dụ lỗi có đủ ảnh theo manifest Tuần 51."

@@ -1,0 +1,6 @@
+﻿note
+"Tuần 47/49: thực nghiệm frozen-feature trên FashionIQ validation, không phải ablation trực tiếp toàn bộ kiến trúc UniFashion."
+"Tuần 50: baseline FashionCLIP + Logistic Regression, học trên calibration và đánh giá held-out riêng. Chưa xác minh toàn bộ dữ liệu pretraining."
+"Tuần 51: phân tích màu/hoa văn theo nhãn chính thức, không đánh giá màu sắc cụ thể. Mất cân bằng lớp chỉ xét tập đánh giá."
+"Kết quả hai cách tính điểm Tuần 51 dùng các tập có đủ nhãn riêng, không so sánh trực tiếp như cùng một tập."
+"Chưa kiểm tra các sản phẩm do Diệu phụ trách. H&M là tùy chọn theo kế hoạch, không chạy trong notebook này."

@@ -1,0 +1,13 @@
+﻿week,finding
+47,C2 đạt macro_R10 cao nhất trong 6 cấu hình: 38.995%.
+47,C2 đạt macro_R50 cao nhất trong 6 cấu hình: 60.490%.
+49,C2 có R5 Macro cao nhất: 30.553%.
+49,C2 có R10 Macro cao nhất: 38.995%.
+49,C2 có R50 Macro cao nhất: 60.490%.
+49,C2 có mAP Macro cao nhất: 22.671%.
+49,C2 có NDCG5 Macro cao nhất: 22.829%.
+49,C2 có NDCG10 Macro cao nhất: 25.554%.
+49,C2 có NDCG50 Macro cao nhất: 30.320%.
+50,Baseline đạt Accuracy 53.00% trên 100 cặp held-out. Đây không phải mô hình CIR fine-tuned.
+51,Màu/hoa văn có lỗi Top 1 cao nhất: 27.97% trên 858 truy vấn chung.
+51,Có 5/6 ví dụ lỗi đủ ảnh theo bảng kiểm tra Tuần 51. Chỉ dùng các ví dụ đủ ảnh khi viết báo cáo.

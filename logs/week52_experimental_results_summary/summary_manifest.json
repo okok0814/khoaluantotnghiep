@@ -1,0 +1,357 @@
+{
+  "task": "Week 52 Experimental Results Summary",
+  "student": "Nguyen Ho Vinh Hien - 523H0026",
+  "planning_week": 20,
+  "dates": "21/12/2026 - 27/12/2026",
+  "scope": "Tổng hợp phần việc Hiển, không xác nhận công việc toàn nhóm",
+  "status": "completed_summary",
+  "verified_packages": 4,
+  "expected_packages": 4,
+  "recall_crosscheck": "Khớp",
+  "training_performed": false,
+  "input_schema_and_consistency_checked": true,
+  "checkpoint_weights_reverified": false,
+  "sources": [
+    {
+      "week": 47,
+      "path": "/content/drive/MyDrive/KHOALUAN/Tuần 47/ablation_results.csv",
+      "sha256": "820bff0f2d56d64a0bc6cd42b89825b98fe0a917eab7cf95e0206a3dc6728a25",
+      "size_bytes": 388
+    },
+    {
+      "week": 49,
+      "path": "/content/drive/MyDrive/KHOALUAN/Tuần 48/macro_results.csv",
+      "sha256": "717148aeb3546c5958cf6f8991208cdb6db73f64c1ae912f445214355d0318a1",
+      "size_bytes": 966
+    },
+    {
+      "week": 49,
+      "path": "/content/drive/MyDrive/KHOALUAN/Tuần 48/category_results.csv",
+      "sha256": "30c69c8e29d652db735b0920b186808b4e93eea25a2837a7571bb068486bfdf3",
+      "size_bytes": 2647
+    },
+    {
+      "week": 49,
+      "path": "/content/drive/MyDrive/KHOALUAN/Tuần 48/status.csv",
+      "sha256": "44d83ecebe53d35c4f6296d6bb33469f7b9112d2a408e45b34c0445b94394616",
+      "size_bytes": 106
+    },
+    {
+      "week": 50,
+      "path": "/content/drive/MyDrive/KHOALUAN/Tuần 50/compatibility_v3/held_out_pairs.csv",
+      "sha256": "0c02cf5f309afed6af938bb17410d2cd342fbb26b6b8f99ca5926f7f6923f35f",
+      "size_bytes": 41367
+    },
+    {
+      "week": 50,
+      "path": "/content/drive/MyDrive/KHOALUAN/Tuần 50/compatibility_v3/calibration_pairs.csv",
+      "sha256": "91206f00a1f8af169b9fe3f662fca2d79c69767344d4028f2e47bebb764331b8",
+      "size_bytes": 16703
+    },
+    {
+      "week": 50,
+      "path": "/content/drive/MyDrive/KHOALUAN/Tuần 50/compatibility_v3/held_out_manifest.json",
+      "sha256": "ed7fd06da754fbf74ef5914394772e7ac2d8a8da4f0958b61791f18d26dafd88",
+      "size_bytes": 343
+    },
+    {
+      "week": 50,
+      "path": "/content/drive/MyDrive/KHOALUAN/Tuần 50/compatibility_v3/evaluation_manifest.json",
+      "sha256": "7e1d4af0e8d8ea91887af4dbcf0e499308ea7184aafc6a336bdb38350b00aa05",
+      "size_bytes": 457
+    },
+    {
+      "week": 50,
+      "path": "/content/drive/MyDrive/KHOALUAN/Tuần 50/compatibility_v3/compatibility_results.csv",
+      "sha256": "9f23a7bebb443c22d3bfcbcee1167828048cd586ec19c5454274f8ac1e212e40",
+      "size_bytes": 44047
+    },
+    {
+      "week": 50,
+      "path": "/content/drive/MyDrive/KHOALUAN/Tuần 50/compatibility_v3/compatibility_metrics.csv",
+      "sha256": "993b2711348d079ccaad50e8fc75df71ff3fbd6a4012defe2ac4beca4acba65a",
+      "size_bytes": 81
+    },
+    {
+      "week": 51,
+      "path": "/content/drive/MyDrive/KHOALUAN/Tuần 51/AttributeErrorAnalysis/attribute_error_summary.csv",
+      "sha256": "4864300bdb1247a916539e136b9ab3295c5e4310442de22d56ac3919ab4961a0",
+      "size_bytes": 1467
+    },
+    {
+      "week": 51,
+      "path": "/content/drive/MyDrive/KHOALUAN/Tuần 51/AttributeErrorAnalysis/class_imbalance_analysis.csv",
+      "sha256": "009705dec7d8790d9519e6cae8e543f15532ee7bfabc509dda14b707e930ab34",
+      "size_bytes": 1680
+    },
+    {
+      "week": 51,
+      "path": "/content/drive/MyDrive/KHOALUAN/Tuần 51/AttributeErrorAnalysis/attribute_error_by_class.csv",
+      "sha256": "17d2005210e5c5c36754358a20f64961e05b37218408bbae2c01d3181781513c",
+      "size_bytes": 8123
+    },
+    {
+      "week": 51,
+      "path": "/content/drive/MyDrive/KHOALUAN/Tuần 51/AttributeErrorAnalysis/error_examples.csv",
+      "sha256": "9cce4457d9715c8cfd906ca82548ffa1dc21d154ab4b1e09a6b30a410515ba30",
+      "size_bytes": 2957
+    },
+    {
+      "week": 51,
+      "path": "/content/drive/MyDrive/KHOALUAN/Tuần 51/AttributeErrorAnalysis/analysis_manifest.json",
+      "sha256": "9deb8a4d3e3dba6aaa2c51ba65218883c40064217c89b476b5359f3436a59068",
+      "size_bytes": 3465
+    },
+    {
+      "week": 51,
+      "path": "/content/drive/MyDrive/KHOALUAN/Tuần 51/AttributeErrorAnalysis/class_imbalance_chart.png",
+      "sha256": "8fe4cc89fc9d67b4b46e091eb256889a11b2bdc8f3fb21d609bc8ce1a22c5cca",
+      "size_bytes": 203845
+    },
+    {
+      "week": 51,
+      "path": "/content/drive/MyDrive/KHOALUAN/Tuần 51/AttributeErrorAnalysis/attribute_confusion_matrix.png",
+      "sha256": "5cca825d720bd5c827754e269dbfb625b8e1e0bb7fd7926a908378953a47cb2f",
+      "size_bytes": 299033
+    },
+    {
+      "week": 51,
+      "path": "/content/drive/MyDrive/KHOALUAN/Tuần 51/AttributeErrorAnalysis/error_examples_01.png",
+      "sha256": "0b7b14ba3dd2f7fac76c37e4a787a6b6c775aafa824c3a8dbdb9abd0c69d22a8",
+      "size_bytes": 1950729
+    },
+    {
+      "week": 51,
+      "path": "/content/drive/MyDrive/KHOALUAN/Tuần 51/AttributeErrorAnalysis/error_examples_02.png",
+      "sha256": "102b62873747391a3d639220ec4d1e66bef0f8bc9512367544e5324cb7cb5026",
+      "size_bytes": 1930719
+    }
+  ],
+  "outputs": [
+    {
+      "week": 47,
+      "file": "tables/week47_ablation.csv",
+      "description": "Bảng so sánh Recall@10 và Recall@50 của 6 cấu hình",
+      "sha256": "41cc3e5288d37fe99bc793cff637560f28d5c8afcac4a1e2cf973c3817603093",
+      "scope": "Tổng hợp",
+      "source": "Tính từ file kết quả đã đọc"
+    },
+    {
+      "week": 47,
+      "file": "figures/week47_ablation.png",
+      "description": "Biểu đồ Recall của 6 cấu hình",
+      "sha256": "f7677ae8fbc9024c3e33990fec6b021c18ce4ca0596dd80420ba30c01feca204",
+      "scope": "Tổng hợp",
+      "source": "Vẽ từ file kết quả đã đọc"
+    },
+    {
+      "week": 47,
+      "file": "tables/week47_fusion_gain.csv",
+      "description": "Chênh lệch Attention-Gated so với Concat, điểm phần trăm",
+      "sha256": "18d8317b3f3fa562c4d4ee474d1a3a29d40af9c85f422609f38bf6452e8fcf4b",
+      "scope": "Tổng hợp",
+      "source": "Tính từ file kết quả đã đọc"
+    },
+    {
+      "week": 49,
+      "file": "tables/week49_macro_metrics.csv",
+      "description": "Bảng Macro Recall, mAP và NDCG của 6 cấu hình",
+      "sha256": "fb4fa2fea4ab957a59a85b39c1366612860db87ffb7dc0d428730a0bb953fcbd",
+      "scope": "Tổng hợp",
+      "source": "Tính từ file kết quả đã đọc"
+    },
+    {
+      "week": 49,
+      "file": "tables/week49_category_metrics.csv",
+      "description": "Bảng chỉ số xếp hạng theo 3 danh mục",
+      "sha256": "7a28fecaeaf5eb70afbb43ffc00e5e0efa37e919f74adb0ca55dfe24633f2117",
+      "scope": "Tổng hợp",
+      "source": "Tính từ file kết quả đã đọc"
+    },
+    {
+      "week": 49,
+      "file": "tables/week49_fusion_gain.csv",
+      "description": "Chênh lệch các chỉ số khi đổi từ Concat sang Attention-Gated",
+      "sha256": "115ac2324df17c2b3e32636270237ae05d474b0496340c54be64e4d50c8d826c",
+      "scope": "Tổng hợp",
+      "source": "Tính từ file kết quả đã đọc"
+    },
+    {
+      "week": 49,
+      "file": "figures/week49_recall.png",
+      "description": "Biểu đồ Macro Recall",
+      "sha256": "43c2b51e34c56a4f77e8b9293a69722869dcb36ccf4546b8ac820ac1e222e015",
+      "scope": "Tổng hợp",
+      "source": "Vẽ từ file kết quả đã đọc"
+    },
+    {
+      "week": 49,
+      "file": "figures/week49_ranking.png",
+      "description": "Biểu đồ mAP và NDCG",
+      "sha256": "7d423d028deed177e061d13c068a197c689f75f713a0d8c082956f7831d782c0",
+      "scope": "Tổng hợp",
+      "source": "Vẽ từ file kết quả đã đọc"
+    },
+    {
+      "week": "47/49",
+      "file": "tables/recall_crosscheck_47_49.csv",
+      "description": "Đối chiếu Recall đã lưu của Tuần 47 và 49",
+      "sha256": "56930db6f9aa89d0a586e094da86a4c2600ece1d98d5018ddc35bad464766cc5",
+      "scope": "Tổng hợp",
+      "source": "Tính từ file kết quả đã đọc"
+    },
+    {
+      "week": 50,
+      "file": "tables/week50_split_summary.csv",
+      "description": "Số cặp calibration và held-out theo nhãn",
+      "sha256": "d4d58d3d9c2a06019577a40c7f7a7945de518c900a33b935b575e38a46bf284d",
+      "scope": "Tổng hợp",
+      "source": "Tính từ file kết quả đã đọc"
+    },
+    {
+      "week": 50,
+      "file": "tables/week50_compatibility_metrics.csv",
+      "description": "Kết quả baseline trên held-out (%)",
+      "sha256": "5f9c888fc31f7cdfd8135a632cb27f68a1d4ec41b4a9034948adbc3b0c098039",
+      "scope": "Tổng hợp",
+      "source": "Tính từ file kết quả đã đọc"
+    },
+    {
+      "week": 50,
+      "file": "tables/week50_confusion_counts.csv",
+      "description": "Ma trận nhầm lẫn từ dự đoán đã lưu",
+      "sha256": "c72d05e546f09650007f0d006f0b234b0062a1c3170c0fb68b357fccc41bebeb",
+      "scope": "Tổng hợp",
+      "source": "Tính từ file kết quả đã đọc"
+    },
+    {
+      "week": 50,
+      "file": "figures/week50_confusion_matrix.png",
+      "description": "Ma trận nhầm lẫn của baseline FashionCLIP + Logistic Regression",
+      "sha256": "edf8b264d092ffdb12dd0ab58b809688cd265ec4c808cadc7df4d60cfc474407",
+      "scope": "Tổng hợp",
+      "source": "Vẽ từ file kết quả đã đọc"
+    },
+    {
+      "week": 51,
+      "file": "tables/week51_attribute_summary.csv",
+      "description": "Tỷ lệ lỗi cả hai cách tính điểm và số mẫu chung",
+      "sha256": "7a968236d4bde81349ab93d4641851d03273f328f135305b4ed2fe944785702f",
+      "scope": "Tổng hợp",
+      "source": "Tính từ file kết quả đã đọc"
+    },
+    {
+      "week": 51,
+      "file": "tables/week51_class_imbalance.csv",
+      "description": "Micro/Macro Error trên các lớp đủ mẫu, điểm ảnh và caption",
+      "sha256": "9714fca97279a596425c9f2dc4eea82697535443f9367455eeb0d1a5f8f458d6",
+      "scope": "Tổng hợp",
+      "source": "Tính từ file kết quả đã đọc"
+    },
+    {
+      "week": 51,
+      "file": "tables/week51_error_by_class.csv",
+      "description": "Tỷ lệ lỗi theo lớp và số mẫu",
+      "sha256": "8cc593e6be0abdc1ca57b29ef06bde6bbac3d9f244e5a837176d0d6704f5c286",
+      "scope": "Tổng hợp",
+      "source": "Tính từ file kết quả đã đọc"
+    },
+    {
+      "week": 51,
+      "file": "tables/week51_error_case_summary.csv",
+      "description": "Mô tả các trường hợp lỗi có ảnh đầy đủ",
+      "sha256": "4457bff47c47fa74e7e1f05fb9c863a98f690032a4d512711a441a5d5bff77a4",
+      "scope": "Tổng hợp",
+      "source": "Tính từ file kết quả đã đọc"
+    },
+    {
+      "week": 51,
+      "file": "figures/week51_attribute_error.png",
+      "description": "Tỷ lệ lỗi Top 1 trên tập chung có đủ 4 nhãn",
+      "sha256": "9e587f0e01a443a55c16587588e667fc827c7d5fd497480499d538a297dcd6fa",
+      "scope": "Tổng hợp",
+      "source": "Vẽ từ file kết quả đã đọc"
+    },
+    {
+      "week": 51,
+      "file": "figures/week51_micro_macro.png",
+      "description": "So sánh Micro và Macro Error",
+      "sha256": "21c0b70ecceb651f7f51d523cc401aa48952b56850e21e8b5efee4ec148005ea",
+      "scope": "Tổng hợp",
+      "source": "Vẽ từ file kết quả đã đọc"
+    },
+    {
+      "week": 51,
+      "file": "figures/week51_class_distribution.png",
+      "description": "Phân bố lớp và tỷ lệ lỗi",
+      "sha256": "8fe4cc89fc9d67b4b46e091eb256889a11b2bdc8f3fb21d609bc8ce1a22c5cca",
+      "scope": "Tổng hợp",
+      "source": "/content/drive/MyDrive/KHOALUAN/Tuần 51/AttributeErrorAnalysis/class_imbalance_chart.png"
+    },
+    {
+      "week": 51,
+      "file": "figures/week51_attribute_confusion.png",
+      "description": "Ma trận nhầm lẫn theo thuộc tính",
+      "sha256": "5cca825d720bd5c827754e269dbfb625b8e1e0bb7fd7926a908378953a47cb2f",
+      "scope": "Tổng hợp",
+      "source": "/content/drive/MyDrive/KHOALUAN/Tuần 51/AttributeErrorAnalysis/attribute_confusion_matrix.png"
+    },
+    {
+      "week": 51,
+      "file": "minh_chung_rieng/error_examples_01.png",
+      "description": "Ví dụ lỗi có chú thích, có thể chứa trường hợp thiếu ảnh",
+      "sha256": "0b7b14ba3dd2f7fac76c37e4a787a6b6c775aafa824c3a8dbdb9abd0c69d22a8",
+      "scope": "Chỉ dùng riêng",
+      "source": "/content/drive/MyDrive/KHOALUAN/Tuần 51/AttributeErrorAnalysis/error_examples_01.png"
+    },
+    {
+      "week": 51,
+      "file": "minh_chung_rieng/error_examples_02.png",
+      "description": "Ví dụ lỗi có chú thích, có thể chứa trường hợp thiếu ảnh",
+      "sha256": "102b62873747391a3d639220ec4d1e66bef0f8bc9512367544e5324cb7cb5026",
+      "scope": "Chỉ dùng riêng",
+      "source": "/content/drive/MyDrive/KHOALUAN/Tuần 51/AttributeErrorAnalysis/error_examples_02.png"
+    },
+    {
+      "week": 52,
+      "file": "tables/week52_task_checklist.csv",
+      "description": "Trạng thái tổng hợp phần việc của Hiển",
+      "sha256": "1ae4ffa1099e91a99d889743ec7fd992b7b9c529f7f43585f9d74db7e864de00",
+      "scope": "Tổng hợp",
+      "source": "Tính từ file kết quả đã đọc"
+    }
+  ],
+  "tasks": [
+    {
+      "week": 47,
+      "task": "Ablation bộ mã hóa văn bản và kết hợp",
+      "status": "Đã tổng hợp",
+      "detail": "Đủ 6 cấu hình, số liệu được kiểm tra phạm vi và thứ tự Recall."
+    },
+    {
+      "week": 49,
+      "task": "Đánh giá Recall, mAP và NDCG",
+      "status": "Đã tổng hợp",
+      "detail": "Đủ 6 cấu hình, 18 hàng theo danh mục, Macro khớp các bảng chi tiết."
+    },
+    {
+      "week": 50,
+      "task": "Tập held-out và baseline tương thích",
+      "status": "Đã tổng hợp",
+      "detail": "Đã kiểm tra 100 cặp held-out, 40 cặp calibration, manifest và các chỉ số tính lại từ dự đoán."
+    },
+    {
+      "week": 51,
+      "task": "Phân tích lỗi thuộc tính và mất cân bằng lớp",
+      "status": "Đã tổng hợp",
+      "detail": "Đủ bảng lỗi, phân tích mất cân bằng và 5 ví dụ lỗi có đủ ảnh theo manifest Tuần 51."
+    }
+  ],
+  "notes": [
+    "Tuần 47/49: thực nghiệm frozen-feature trên FashionIQ validation, không phải ablation trực tiếp toàn bộ kiến trúc UniFashion.",
+    "Tuần 50: baseline FashionCLIP + Logistic Regression, học trên calibration và đánh giá held-out riêng. Chưa xác minh toàn bộ dữ liệu pretraining.",
+    "Tuần 51: phân tích màu/hoa văn theo nhãn chính thức, không đánh giá màu sắc cụ thể. Mất cân bằng lớp chỉ xét tập đánh giá.",
+    "Kết quả hai cách tính điểm Tuần 51 dùng các tập có đủ nhãn riêng, không so sánh trực tiếp như cùng một tập.",
+    "Chưa kiểm tra các sản phẩm do Diệu phụ trách. H&M là tùy chọn theo kế hoạch, không chạy trong notebook này."
+  ]
+}

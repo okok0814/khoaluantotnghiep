@@ -1,0 +1,15 @@
+﻿Tuần,File,Thư mục,Trạng thái
+47,ablation_results.csv,/content/drive/MyDrive/KHOALUAN/Tuần 47,Có file
+49,macro_results.csv,/content/drive/MyDrive/KHOALUAN/Tuần 48,Có file
+49,category_results.csv,/content/drive/MyDrive/KHOALUAN/Tuần 48,Có file
+50,held_out_pairs.csv,/content/drive/MyDrive/KHOALUAN/Tuần 50/compatibility_v3,Có file
+50,calibration_pairs.csv,/content/drive/MyDrive/KHOALUAN/Tuần 50/compatibility_v3,Có file
+50,held_out_manifest.json,/content/drive/MyDrive/KHOALUAN/Tuần 50/compatibility_v3,Có file
+50,compatibility_metrics.csv,/content/drive/MyDrive/KHOALUAN/Tuần 50/compatibility_v3,Có file
+50,compatibility_results.csv,/content/drive/MyDrive/KHOALUAN/Tuần 50/compatibility_v3,Có file
+50,evaluation_manifest.json,/content/drive/MyDrive/KHOALUAN/Tuần 50/compatibility_v3,Có file
+51,attribute_error_summary.csv,/content/drive/MyDrive/KHOALUAN/Tuần 51/AttributeErrorAnalysis,Có file
+51,class_imbalance_analysis.csv,/content/drive/MyDrive/KHOALUAN/Tuần 51/AttributeErrorAnalysis,Có file
+51,attribute_error_by_class.csv,/content/drive/MyDrive/KHOALUAN/Tuần 51/AttributeErrorAnalysis,Có file
+51,error_examples.csv,/content/drive/MyDrive/KHOALUAN/Tuần 51/AttributeErrorAnalysis,Có file
+51,analysis_manifest.json,/content/drive/MyDrive/KHOALUAN/Tuần 51/AttributeErrorAnalysis,Có file

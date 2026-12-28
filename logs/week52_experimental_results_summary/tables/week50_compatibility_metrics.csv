@@ -1,0 +1,2 @@
+﻿method,n,accuracy,precision,recall,f1
+FashionCLIP đóng băng + Logistic Regression,100,53.0,52.54237288135593,62.0,56.88073394495413
