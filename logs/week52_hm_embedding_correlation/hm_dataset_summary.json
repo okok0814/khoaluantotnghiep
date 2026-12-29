@@ -1,0 +1,35 @@
+{
+  "raw_articles": 105542,
+  "raw_transactions": 31788324,
+  "indexed_images": 105100,
+  "window": {
+    "window_days": 28,
+    "future_days": 7,
+    "start_date": "2020-08-26",
+    "split_date": "2020-09-16",
+    "end_date": "2020-09-22",
+    "selected_articles": 2000,
+    "require_images": true,
+    "window_transactions": 642695,
+    "history_transactions": 493208,
+    "future_transactions": 149487,
+    "unique_customers_window": 192334
+  },
+  "baskets": {
+    "n_baskets_total": 259193,
+    "n_baskets_multi_item": 137299,
+    "n_baskets_skipped_gt_max": 81,
+    "max_basket_size": 20,
+    "min_co_count": 3,
+    "total_unique_copurchased_pairs_ge1": 408540,
+    "filtered_copurchased_pairs": 63064
+  },
+  "pair_type_counts": {
+    "same_group_distinct": 32650,
+    "cross_group_complement": 28785,
+    "same_product_variant": 1629
+  },
+  "control_global_pairs": 20000,
+  "control_same_group_pairs": 20000,
+  "temporal_eval_customers": 2000
+}

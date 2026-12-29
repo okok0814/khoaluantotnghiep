@@ -1,0 +1,10 @@
+# log: 20261229-095955-ex2-analyze-hm-correlation.txt
+Loaded 2000 articles, 6 representations: ['unifashion_image', 'unifashion_text', 'unifashion_multimodal', 'fashionclip_image', 'fashionclip_text', 'fashionclip_multimodal']
+Pairs: co-purchased=63064, global_ctrl=20000, same_group_ctrl=20000 | temporal_customers=2000
+  unifashion_image       | AUC(all)=0.725 | AUC(same_grp)=0.723 | rho_PMI(all/dist)=0.361/0.331 | temp_AUC(pop)=58.9%
+  unifashion_text        | AUC(all)=0.710 | AUC(same_grp)=0.726 | rho_PMI(all/dist)=0.334/0.295 | temp_AUC(pop)=57.9%
+  unifashion_multimodal  | AUC(all)=0.730 | AUC(same_grp)=0.737 | rho_PMI(all/dist)=0.361/0.329 | temp_AUC(pop)=59.0%
+  fashionclip_image      | AUC(all)=0.735 | AUC(same_grp)=0.717 | rho_PMI(all/dist)=0.332/0.292 | temp_AUC(pop)=57.4%
+  fashionclip_text       | AUC(all)=0.732 | AUC(same_grp)=0.745 | rho_PMI(all/dist)=0.350/0.311 | temp_AUC(pop)=58.8%
+  fashionclip_multimodal | AUC(all)=0.754 | AUC(same_grp)=0.752 | rho_PMI(all/dist)=0.381/0.343 | temp_AUC(pop)=59.1%
+Wrote H&M correlation analysis artifacts and weekly_report.md to /content/drive/MyDrive/Thesis/UniFashion/week8/hm_correlation_week52

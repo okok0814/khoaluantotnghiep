@@ -1,0 +1,56 @@
+# log: 20261229-094800-ex1-extract-hm-embeddings.txt
+Loading H&M metadata: /content/hm_data/tables/articles.parquet
+Loading H&M transactions: /content/hm_data/tables/transactions_train.parquet
+Raw H&M rows: articles=105,542, transactions=31,788,324
+Indexed H&M images: 105,100 (multimodal=True)
+Active window: {"window_days": 28, "future_days": 7, "start_date": "2020-08-26", "split_date": "2020-09-16", "end_date": "2020-09-22", "selected_articles": 2000, "require_images": true, "window_transactions": 642695, "history_transactions": 493208, "future_transactions": 149487, "unique_customers_window": 192334}
+Basket co-purchase stats: {"n_baskets_total": 259193, "n_baskets_multi_item": 137299, "n_baskets_skipped_gt_max": 81, "max_basket_size": 20, "min_co_count": 3, "total_unique_copurchased_pairs_ge1": 408540, "filtered_copurchased_pairs": 63064}
+Pair types: {'same_group_distinct': 32650, 'cross_group_complement': 28785, 'same_product_variant': 1629}
+Controls: global=20000, same_group=20000 | temporal customers=2000
+Hashing step90000 checkpoint...
+PASS | checkpoint SHA-256 1b41d1f442785030c51148b0538097b17fd1aec8b3d7653c0b4829adf448b9e5
+Restored recorded source line endings: /content/hm_correlation_week52/third_party/UniFashion/src/blip_fine_tune_2.py
+Restored recorded source line endings: /content/hm_correlation_week52/third_party/UniFashion/src/data_utils.py
+Restored recorded source line endings: /content/hm_correlation_week52/third_party/UniFashion/src/lavis/common/registry.py
+Restored recorded source line endings: /content/hm_correlation_week52/third_party/UniFashion/src/lavis/common/dist_utils.py
+Restored recorded source line endings: /content/hm_correlation_week52/third_party/UniFashion/src/lavis/common/utils.py
+Restored recorded source line endings: /content/hm_correlation_week52/third_party/UniFashion/src/lavis/common/logger.py
+Restored recorded source line endings: /content/hm_correlation_week52/third_party/UniFashion/src/lavis/models/base_model.py
+Restored recorded source line endings: /content/hm_correlation_week52/third_party/UniFashion/src/lavis/models/eva_vit.py
+Restored recorded source line endings: /content/hm_correlation_week52/third_party/UniFashion/src/lavis/models/clip_vit.py
+Restored recorded source line endings: /content/hm_correlation_week52/third_party/UniFashion/src/lavis/models/blip2_models/blip2.py
+Restored recorded source line endings: /content/hm_correlation_week52/third_party/UniFashion/src/lavis/models/blip2_models/Qformer.py
+Restored recorded source line endings: /content/hm_correlation_week52/third_party/UniFashion/src/lavis/models/blip2_models/blip2_qformer_cir_rerank.py
+Restored recorded source line endings: /content/hm_correlation_week52/third_party/UniFashion/src/lavis/models/blip_models/blip_outputs.py
+Restored recorded source line endings: /content/hm_correlation_week52/third_party/UniFashion/src/lavis/configs/models/blip2/blip2_pretrain.yaml
+PASS | original-run fingerprint, config, code and assets
+/usr/local/lib/python3.12/dist-packages/transformers/utils/generic.py:441: FutureWarning: `torch.utils._pytree._register_pytree_node` is deprecated. Please use `torch.utils._pytree.register_pytree_node` instead.
+  _torch_pytree._register_pytree_node(
+/usr/local/lib/python3.12/dist-packages/transformers/utils/generic.py:309: FutureWarning: `torch.utils._pytree._register_pytree_node` is deprecated. Please use `torch.utils._pytree.register_pytree_node` instead.
+  _torch_pytree._register_pytree_node(
+[UniFashion] encoded 320/2000
+[UniFashion] encoded 640/2000
+[UniFashion] encoded 960/2000
+[UniFashion] encoded 1280/2000
+[UniFashion] encoded 1600/2000
+[UniFashion] encoded 1920/2000
+[UniFashion] encoded 2000/2000
+Loading FashionCLIP (patrickjohncyh/fashion-clip @ 7e3ba62ce16b)...
+/usr/local/lib/python3.12/dist-packages/huggingface_hub/file_download.py:949: FutureWarning: `resume_download` is deprecated and will be removed in version 1.0.0. Downloads always resume when possible. If you want to force a new download, use `force_download=True`.
+  warnings.warn(
+preprocessor_config.json:   0%|          | 0.00/316 [00:00<?, ?B/s]preprocessor_config.json: 100%|##########| 316/316 [00:00<00:00, 1.54MB/s]
+tokenizer_config.json:   0%|          | 0.00/568 [00:00<?, ?B/s]tokenizer_config.json: 100%|##########| 568/568 [00:00<00:00, 2.73MB/s]
+vocab.json: 0.00B [00:00, ?B/s]vocab.json: 862kB [00:00, 22.8MB/s]
+merges.txt: 0.00B [00:00, ?B/s]merges.txt: 525kB [00:00, 92.9MB/s]
+tokenizer.json: 0.00B [00:00, ?B/s]tokenizer.json: 2.22MB [00:00, 136MB/s]
+special_tokens_map.json:   0%|          | 0.00/389 [00:00<?, ?B/s]special_tokens_map.json: 100%|##########| 389/389 [00:00<00:00, 2.10MB/s]
+config.json: 0.00B [00:00, ?B/s]config.json: 4.46kB [00:00, 15.3MB/s]
+model.safetensors:   0%|          | 0.00/605M [00:00<?, ?B/s]model.safetensors:  22%|##2       | 134M/605M [00:04<00:16, 28.1MB/s]model.safetensors:  44%|####4     | 268M/605M [00:10<00:13, 24.4MB/s]model.safetensors: 100%|##########| 605M/605M [00:19<00:00, 33.2MB/s]model.safetensors: 100%|##########| 605M/605M [00:19<00:00, 31.5MB/s]
+[FashionCLIP] encoded 320/2000
+[FashionCLIP] encoded 640/2000
+[FashionCLIP] encoded 960/2000
+[FashionCLIP] encoded 1280/2000
+[FashionCLIP] encoded 1600/2000
+[FashionCLIP] encoded 1920/2000
+[FashionCLIP] encoded 2000/2000
+EXTRACTION COMPLETED | saved /content/drive/MyDrive/Thesis/UniFashion/week8/hm_correlation_week52/embeddings/hm_article_embeddings.npz (11,412,973 bytes)

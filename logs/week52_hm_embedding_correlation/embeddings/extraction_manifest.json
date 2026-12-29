@@ -1,0 +1,50 @@
+{
+  "task": "Week 20 (calendar week 52): H&M embedding-purchase correlation note",
+  "checkpoint": "best_recall_step90000.pt",
+  "checkpoint_sha256": "1b41d1f442785030c51148b0538097b17fd1aec8b3d7653c0b4829adf448b9e5",
+  "checkpoint_kind": "full_training",
+  "optimizer_steps": 90000,
+  "completed_epochs": 10,
+  "next_epoch_one_based": 11,
+  "completed_batches_in_current_epoch": 0,
+  "planned_epochs": 10,
+  "fashionclip_control": {
+    "model": "patrickjohncyh/fashion-clip",
+    "revision": "7e3ba62ce16b379a1ab479346b66f192e76f51b7"
+  },
+  "precision": "fp32",
+  "gpu": "Tesla T4",
+  "torch": "2.6.0+cu124",
+  "multimodal_images_used": true,
+  "articles": 2000,
+  "arrays": {
+    "unifashion_text": [
+      2000,
+      256
+    ],
+    "fashionclip_text": [
+      2000,
+      512
+    ],
+    "unifashion_image": [
+      2000,
+      256
+    ],
+    "fashionclip_image": [
+      2000,
+      512
+    ]
+  },
+  "embeddings_sha256": "b3ecbe663283318b17a27ee5480aa640f7a02acbd5419a584ba688d12f25fa17",
+  "model_load": {
+    "matched_keys": 338
+  },
+  "code_sha256": {
+    "extract_hm_embeddings.py": "c4d26489531fb2c032743469724cab4dbe19b602b882963526f0a289c28c85df",
+    "hm_embedding_correlation.py": "9a3e9b605128a73e72f0e5aa5ef7c9a26145dbd6a2a15654ffc355d7ba7eb827"
+  },
+  "encoding_seconds": {
+    "unifashion": 317.7493762899999,
+    "fashionclip": 25.991581063000012
+  }
+}
